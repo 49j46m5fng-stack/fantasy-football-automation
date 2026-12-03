@@ -1,0 +1,5427 @@
+{
+  "authoritative": false,
+  "competition": {
+    "analytics": {
+      "boom_threshold": 1.5,
+      "bust_threshold": 0.8,
+      "donut_pool": {
+        "delivery_offset_weeks": 1,
+        "enabled": true,
+        "leagues": [
+          "goats",
+          "doats"
+        ],
+        "tie_policy": "unresolved",
+        "total_weeks": 17
+      },
+      "luck": {
+        "lucky_threshold": 0.5,
+        "unlucky_threshold": 0.5
+      },
+      "minimum_projection_for_ratio": 1.0,
+      "power_rankings": {
+        "all_play_weight": 0.25,
+        "lineup_efficiency_weight": 0.1,
+        "projection_strength_weight": 0.15,
+        "recent_form_weeks": 3,
+        "recent_form_weight": 0.2,
+        "scoring_strength_weight": 0.3
+      }
+    },
+    "leagues": {
+      "doats": {
+        "league_id": "1400610568489947136",
+        "name": "DOATs",
+        "promotion_spots": 2,
+        "tier": 2
+      },
+      "goats": {
+        "league_id": "1400610465024839680",
+        "name": "GOATs",
+        "playoff_spots": 8,
+        "relegation_spots": 2,
+        "tier": 1
+      }
+    },
+    "promotion_rules": {
+      "doats_playoff_champion_promoted": true,
+      "doats_regular_season_champion_promoted": true,
+      "if_same_champion_promote_playoff_runner_up": true
+    },
+    "simulation": {
+      "random_seed": 2026,
+      "simulations": 10000
+    }
+  },
+  "context_type": "fantasy_agent_context",
+  "derived_from": {
+    "doats": {
+      "baseline_snapshot": {
+        "created_at": "2026-12-03T22:09:42.083396+00:00",
+        "path": "data/2026/doats/week_13_baseline.json",
+        "schema_version": 1,
+        "sha256": "8cc4e90f3d9c5e11be3910e852cf9c0bca53589f7b83e862821bbf73fb4fa637",
+        "stage": "baseline"
+      }
+    },
+    "goats": {
+      "baseline_snapshot": {
+        "created_at": "2026-12-03T22:09:42.068578+00:00",
+        "path": "data/2026/goats/week_13_baseline.json",
+        "schema_version": 1,
+        "sha256": "57d1c566984707766e7b3b4ab947c1deaba9fbdec4169f116512db52a2203374",
+        "stage": "baseline"
+      }
+    }
+  },
+  "leagues": {
+    "doats": {
+      "league_id": "1400610568489947136",
+      "league_key": "doats",
+      "matchups": [
+        {
+          "matchup_id": 1,
+          "projection_lead": {
+            "leader_manager_name": "NeilCarlson",
+            "leader_roster_id": 5,
+            "margin": 9.959999999999994,
+            "tied": false
+          },
+          "team_a": {
+            "manager_name": "DBMixer",
+            "projection": 124.06000000000002,
+            "roster_id": 4
+          },
+          "team_b": {
+            "manager_name": "NeilCarlson",
+            "projection": 134.02,
+            "roster_id": 5
+          }
+        },
+        {
+          "matchup_id": 2,
+          "projection_lead": {
+            "leader_manager_name": "tlt292001",
+            "leader_roster_id": 6,
+            "margin": 25.730000000000018,
+            "tied": false
+          },
+          "team_a": {
+            "manager_name": "tlt292001",
+            "projection": 128.74,
+            "roster_id": 6
+          },
+          "team_b": {
+            "manager_name": "AGCallinAudible",
+            "projection": 103.00999999999999,
+            "roster_id": 8
+          }
+        },
+        {
+          "matchup_id": 3,
+          "projection_lead": {
+            "leader_manager_name": "Nafedog1",
+            "leader_roster_id": 1,
+            "margin": 76.71000000000001,
+            "tied": false
+          },
+          "team_a": {
+            "manager_name": "Nafedog1",
+            "projection": 134.53,
+            "roster_id": 1
+          },
+          "team_b": {
+            "manager_name": "sofiacaballero",
+            "projection": 57.82,
+            "roster_id": 7
+          }
+        },
+        {
+          "matchup_id": 4,
+          "projection_lead": {
+            "leader_manager_name": "Bitcoin89",
+            "leader_roster_id": 2,
+            "margin": 7.009999999999991,
+            "tied": false
+          },
+          "team_a": {
+            "manager_name": "Bitcoin89",
+            "projection": 130.35,
+            "roster_id": 2
+          },
+          "team_b": {
+            "manager_name": "DOATGOAT",
+            "projection": 123.34,
+            "roster_id": 3
+          }
+        }
+      ],
+      "name": "DOATs",
+      "projection_method": {
+        "category": "proj",
+        "exact_league_scoring": false,
+        "point_field": "pts_ppr",
+        "provider": "Sleeper unofficial projection feed"
+      },
+      "rules": {
+        "league_id": "1400610568489947136",
+        "name": "DOATs",
+        "promotion_spots": 2,
+        "tier": 2
+      },
+      "teams": [
+        {
+          "baseline_projection": 134.53,
+          "known_projected_points": 134.53,
+          "manager_name": "Nafedog1",
+          "matchup_id": 3,
+          "opponent_roster_id": 7,
+          "owner_id": "1400606924663205888",
+          "projection_complete": true,
+          "roster_id": 1,
+          "rostered_players": [
+            {
+              "injury_status": null,
+              "player_id": "10229",
+              "player_name": "Rashee Rice",
+              "position": "WR",
+              "projected_points": 13.73,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "KC"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "12495",
+              "player_name": "Ollie Gordon II",
+              "position": "RB",
+              "projected_points": 9.69,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "MIA"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "12501",
+              "player_name": "Matthew Golden",
+              "position": "WR",
+              "projected_points": 16.86,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "GB"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12507",
+              "player_name": "Omarion Hampton",
+              "position": "RB",
+              "projected_points": 12.8,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "LAC"
+            },
+            {
+              "injury_status": "Out",
+              "player_id": "12517",
+              "player_name": "Colston Loveland",
+              "position": "TE",
+              "projected_points": 0.0,
+              "projection_reason": "Sleeper reports injury_status='Out' and provides no pts_ppr value.",
+              "projection_source": "sleeper_out_zero",
+              "team": "CHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12518",
+              "player_name": "Tyler Warren",
+              "position": "TE",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "IND"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13322",
+              "player_name": "Sam Roush",
+              "position": "TE",
+              "projected_points": 7.09,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13337",
+              "player_name": "Emmett Johnson",
+              "position": "RB",
+              "projected_points": 7.57,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "KC"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13345",
+              "player_name": "Jonah Coleman",
+              "position": "RB",
+              "projected_points": 17.39,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DEN"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "5846",
+              "player_name": "DK Metcalf",
+              "position": "WR",
+              "projected_points": 8.35,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "PIT"
+            },
+            {
+              "injury_status": "IR",
+              "player_id": "5859",
+              "player_name": "A.J. Brown",
+              "position": "WR",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "NE"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6650",
+              "player_name": "Chase McLaughlin",
+              "position": "K",
+              "projected_points": 8.85,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "TB"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6770",
+              "player_name": "Joe Burrow",
+              "position": "QB",
+              "projected_points": 20.72,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8148",
+              "player_name": "Jameson Williams",
+              "position": "WR",
+              "projected_points": 13.49,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9221",
+              "player_name": "Jahmyr Gibbs",
+              "position": "RB",
+              "projected_points": 27.49,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "MIN",
+              "player_name": "Minnesota Vikings",
+              "position": "DEF",
+              "projected_points": 8.91,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "MIN"
+            }
+          ],
+          "special_projection_notes": [],
+          "starters": [
+            {
+              "injury_status": null,
+              "player_id": "6770",
+              "player_name": "Joe Burrow",
+              "position": "QB",
+              "projected_points": 20.72,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 1,
+              "team": "CIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9221",
+              "player_name": "Jahmyr Gibbs",
+              "position": "RB",
+              "projected_points": 27.49,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 2,
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13345",
+              "player_name": "Jonah Coleman",
+              "position": "RB",
+              "projected_points": 17.39,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 3,
+              "team": "DEN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8148",
+              "player_name": "Jameson Williams",
+              "position": "WR",
+              "projected_points": 13.49,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 4,
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "10229",
+              "player_name": "Rashee Rice",
+              "position": "WR",
+              "projected_points": 13.73,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 5,
+              "team": "KC"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13322",
+              "player_name": "Sam Roush",
+              "position": "TE",
+              "projected_points": 7.09,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 6,
+              "team": "CHI"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "12501",
+              "player_name": "Matthew Golden",
+              "position": "WR",
+              "projected_points": 16.86,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 7,
+              "team": "GB"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6650",
+              "player_name": "Chase McLaughlin",
+              "position": "K",
+              "projected_points": 8.85,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 8,
+              "team": "TB"
+            },
+            {
+              "injury_status": null,
+              "player_id": "MIN",
+              "player_name": "Minnesota Vikings",
+              "position": "DEF",
+              "projected_points": 8.91,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 9,
+              "team": "MIN"
+            }
+          ],
+          "starters_raw": [
+            "6770",
+            "9221",
+            "13345",
+            "8148",
+            "10229",
+            "13322",
+            "12501",
+            "6650",
+            "MIN"
+          ],
+          "warnings": []
+        },
+        {
+          "baseline_projection": 130.35,
+          "known_projected_points": 130.35,
+          "manager_name": "Bitcoin89",
+          "matchup_id": 4,
+          "opponent_roster_id": 3,
+          "owner_id": "1137284513362714624",
+          "projection_complete": true,
+          "roster_id": 2,
+          "rostered_players": [
+            {
+              "injury_status": null,
+              "player_id": "10213",
+              "player_name": "Tre Tucker",
+              "position": "WR",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "LV"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11783",
+              "player_name": "Ryan Flournoy",
+              "position": "WR",
+              "projected_points": 6.58,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DAL"
+            },
+            {
+              "injury_status": "IR",
+              "player_id": "12489",
+              "player_name": "RJ Harvey",
+              "position": "RB",
+              "projected_points": 9.56,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DEN"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "12506",
+              "player_name": "Harold Fannin Jr.",
+              "position": "TE",
+              "projected_points": 10.87,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CLE"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13833",
+              "player_name": "Dominic Zvada",
+              "position": "K",
+              "projected_points": 8.2,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "NYG"
+            },
+            {
+              "injury_status": null,
+              "player_id": "3294",
+              "player_name": "Dak Prescott",
+              "position": "QB",
+              "projected_points": 15.33,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "4034",
+              "player_name": "Christian McCaffrey",
+              "position": "RB",
+              "projected_points": 20.22,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "SF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "4217",
+              "player_name": "George Kittle",
+              "position": "TE",
+              "projected_points": 13.27,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "SF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "5844",
+              "player_name": "T.J. Hockenson",
+              "position": "TE",
+              "projected_points": 10.69,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "MIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6794",
+              "player_name": "Justin Jefferson",
+              "position": "WR",
+              "projected_points": 17.34,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "MIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8144",
+              "player_name": "Chris Olave",
+              "position": "WR",
+              "projected_points": 13.9,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "NO"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8155",
+              "player_name": "Breece Hall",
+              "position": "RB",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "NYJ"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "8167",
+              "player_name": "Christian Watson",
+              "position": "WR",
+              "projected_points": 16.95,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "GB"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "8183",
+              "player_name": "Brock Purdy",
+              "position": "QB",
+              "projected_points": 19.92,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "SF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9224",
+              "player_name": "Chase Brown",
+              "position": "RB",
+              "projected_points": 11.79,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "BUF",
+              "player_name": "Buffalo Bills",
+              "position": "DEF",
+              "projected_points": 8.76,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "BUF"
+            }
+          ],
+          "special_projection_notes": [],
+          "starters": [
+            {
+              "injury_status": "Questionable",
+              "player_id": "8183",
+              "player_name": "Brock Purdy",
+              "position": "QB",
+              "projected_points": 19.92,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 1,
+              "team": "SF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9224",
+              "player_name": "Chase Brown",
+              "position": "RB",
+              "projected_points": 11.79,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 2,
+              "team": "CIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "4034",
+              "player_name": "Christian McCaffrey",
+              "position": "RB",
+              "projected_points": 20.22,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 3,
+              "team": "SF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6794",
+              "player_name": "Justin Jefferson",
+              "position": "WR",
+              "projected_points": 17.34,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 4,
+              "team": "MIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8144",
+              "player_name": "Chris Olave",
+              "position": "WR",
+              "projected_points": 13.9,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 5,
+              "team": "NO"
+            },
+            {
+              "injury_status": null,
+              "player_id": "4217",
+              "player_name": "George Kittle",
+              "position": "TE",
+              "projected_points": 13.27,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 6,
+              "team": "SF"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "8167",
+              "player_name": "Christian Watson",
+              "position": "WR",
+              "projected_points": 16.95,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 7,
+              "team": "GB"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13833",
+              "player_name": "Dominic Zvada",
+              "position": "K",
+              "projected_points": 8.2,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 8,
+              "team": "NYG"
+            },
+            {
+              "injury_status": null,
+              "player_id": "BUF",
+              "player_name": "Buffalo Bills",
+              "position": "DEF",
+              "projected_points": 8.76,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 9,
+              "team": "BUF"
+            }
+          ],
+          "starters_raw": [
+            "8183",
+            "9224",
+            "4034",
+            "6794",
+            "8144",
+            "4217",
+            "8167",
+            "13833",
+            "BUF"
+          ],
+          "warnings": []
+        },
+        {
+          "baseline_projection": 123.34,
+          "known_projected_points": 123.34,
+          "manager_name": "DOATGOAT",
+          "matchup_id": 4,
+          "opponent_roster_id": 2,
+          "owner_id": "1400880872927817728",
+          "projection_complete": true,
+          "roster_id": 3,
+          "rostered_players": [
+            {
+              "injury_status": null,
+              "player_id": "12527",
+              "player_name": "Ashton Jeanty",
+              "position": "RB",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "LV"
+            },
+            {
+              "injury_status": null,
+              "player_id": "1466",
+              "player_name": "Travis Kelce",
+              "position": "TE",
+              "projected_points": 11.86,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "KC"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "2216",
+              "player_name": "Mike Evans",
+              "position": "WR",
+              "projected_points": 15.38,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "SF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "4046",
+              "player_name": "Patrick Mahomes",
+              "position": "QB",
+              "projected_points": 17.83,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "KC"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "5947",
+              "player_name": "Jakobi Meyers",
+              "position": "WR",
+              "projected_points": 10.58,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "JAX"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "6801",
+              "player_name": "Tee Higgins",
+              "position": "WR",
+              "projected_points": 14.53,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6804",
+              "player_name": "Jordan Love",
+              "position": "QB",
+              "projected_points": 20.0,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "GB"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7042",
+              "player_name": "Tyler Bass",
+              "position": "K",
+              "projected_points": 8.4,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "BUF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7526",
+              "player_name": "Jaylen Waddle",
+              "position": "WR",
+              "projected_points": 11.29,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DEN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7588",
+              "player_name": "Javonte Williams",
+              "position": "RB",
+              "projected_points": 13.85,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8150",
+              "player_name": "Kyren Williams",
+              "position": "RB",
+              "projected_points": 12.47,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "LAR"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9484",
+              "player_name": "Tucker Kraft",
+              "position": "TE",
+              "projected_points": 11.51,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "GB"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "9487",
+              "player_name": "Parker Washington",
+              "position": "WR",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "JAX"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9509",
+              "player_name": "Bijan Robinson",
+              "position": "RB",
+              "projected_points": 21.25,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "ATL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "PIT",
+              "player_name": "Pittsburgh Steelers",
+              "position": "DEF",
+              "projected_points": 7.13,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "PIT"
+            }
+          ],
+          "special_projection_notes": [],
+          "starters": [
+            {
+              "injury_status": null,
+              "player_id": "6804",
+              "player_name": "Jordan Love",
+              "position": "QB",
+              "projected_points": 20.0,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 1,
+              "team": "GB"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7588",
+              "player_name": "Javonte Williams",
+              "position": "RB",
+              "projected_points": 13.85,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 2,
+              "team": "DAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9509",
+              "player_name": "Bijan Robinson",
+              "position": "RB",
+              "projected_points": 21.25,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 3,
+              "team": "ATL"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "6801",
+              "player_name": "Tee Higgins",
+              "position": "WR",
+              "projected_points": 14.53,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 4,
+              "team": "CIN"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "2216",
+              "player_name": "Mike Evans",
+              "position": "WR",
+              "projected_points": 15.38,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 5,
+              "team": "SF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9484",
+              "player_name": "Tucker Kraft",
+              "position": "TE",
+              "projected_points": 11.51,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 6,
+              "team": "GB"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7526",
+              "player_name": "Jaylen Waddle",
+              "position": "WR",
+              "projected_points": 11.29,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 7,
+              "team": "DEN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7042",
+              "player_name": "Tyler Bass",
+              "position": "K",
+              "projected_points": 8.4,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 8,
+              "team": "BUF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "PIT",
+              "player_name": "Pittsburgh Steelers",
+              "position": "DEF",
+              "projected_points": 7.13,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 9,
+              "team": "PIT"
+            }
+          ],
+          "starters_raw": [
+            "6804",
+            "7588",
+            "9509",
+            "6801",
+            "2216",
+            "9484",
+            "7526",
+            "7042",
+            "PIT"
+          ],
+          "warnings": []
+        },
+        {
+          "baseline_projection": 124.06000000000002,
+          "known_projected_points": 124.06000000000002,
+          "manager_name": "DBMixer",
+          "matchup_id": 1,
+          "opponent_roster_id": 5,
+          "owner_id": "1022557249803284480",
+          "projection_complete": true,
+          "roster_id": 4,
+          "rostered_players": [
+            {
+              "injury_status": null,
+              "player_id": "10859",
+              "player_name": "Sam LaPorta",
+              "position": "TE",
+              "projected_points": 12.76,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11533",
+              "player_name": "Brandon Aubrey",
+              "position": "K",
+              "projected_points": 8.26,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11584",
+              "player_name": "Bucky Irving",
+              "position": "RB",
+              "projected_points": 21.16,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "TB"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11586",
+              "player_name": "Blake Corum",
+              "position": "RB",
+              "projected_points": 14.31,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "LAR"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11635",
+              "player_name": "Ladd McConkey",
+              "position": "WR",
+              "projected_points": 10.99,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "LAC"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12491",
+              "player_name": "Corey Kiner",
+              "position": "RB",
+              "projected_points": 5.21,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "NE"
+            },
+            {
+              "injury_status": "Out",
+              "player_id": "13276",
+              "player_name": "Omar Cooper Jr.",
+              "position": "WR",
+              "projected_points": 0.0,
+              "projection_reason": "Sleeper reports injury_status='Out' and provides no pts_ppr value.",
+              "projection_source": "sleeper_out_zero",
+              "team": "NYJ"
+            },
+            {
+              "injury_status": null,
+              "player_id": "2449",
+              "player_name": "Stefon Diggs",
+              "position": "WR",
+              "projected_points": 13.68,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "WAS"
+            },
+            {
+              "injury_status": null,
+              "player_id": "4984",
+              "player_name": "Josh Allen",
+              "position": "QB",
+              "projected_points": 21.28,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "BUF"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "5892",
+              "player_name": "David Montgomery",
+              "position": "RB",
+              "projected_points": 9.06,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "HOU"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6806",
+              "player_name": "J.K. Dobbins",
+              "position": "RB",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": null
+            },
+            {
+              "injury_status": null,
+              "player_id": "8112",
+              "player_name": "Drake London",
+              "position": "WR",
+              "projected_points": 18.09,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "ATL"
+            },
+            {
+              "injury_status": "IR",
+              "player_id": "9493",
+              "player_name": "Puka Nacua",
+              "position": "WR",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "LAR"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9758",
+              "player_name": "C.J. Stroud",
+              "position": "QB",
+              "projected_points": 17.64,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "HOU"
+            },
+            {
+              "injury_status": null,
+              "player_id": "TB",
+              "player_name": "Tampa Bay Buccaneers",
+              "position": "DEF",
+              "projected_points": 8.78,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "TB"
+            }
+          ],
+          "special_projection_notes": [],
+          "starters": [
+            {
+              "injury_status": null,
+              "player_id": "4984",
+              "player_name": "Josh Allen",
+              "position": "QB",
+              "projected_points": 21.28,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 1,
+              "team": "BUF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11584",
+              "player_name": "Bucky Irving",
+              "position": "RB",
+              "projected_points": 21.16,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 2,
+              "team": "TB"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "5892",
+              "player_name": "David Montgomery",
+              "position": "RB",
+              "projected_points": 9.06,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 3,
+              "team": "HOU"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11635",
+              "player_name": "Ladd McConkey",
+              "position": "WR",
+              "projected_points": 10.99,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 4,
+              "team": "LAC"
+            },
+            {
+              "injury_status": null,
+              "player_id": "2449",
+              "player_name": "Stefon Diggs",
+              "position": "WR",
+              "projected_points": 13.68,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 5,
+              "team": "WAS"
+            },
+            {
+              "injury_status": null,
+              "player_id": "10859",
+              "player_name": "Sam LaPorta",
+              "position": "TE",
+              "projected_points": 12.76,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 6,
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8112",
+              "player_name": "Drake London",
+              "position": "WR",
+              "projected_points": 18.09,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 7,
+              "team": "ATL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11533",
+              "player_name": "Brandon Aubrey",
+              "position": "K",
+              "projected_points": 8.26,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 8,
+              "team": "DAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "TB",
+              "player_name": "Tampa Bay Buccaneers",
+              "position": "DEF",
+              "projected_points": 8.78,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 9,
+              "team": "TB"
+            }
+          ],
+          "starters_raw": [
+            "4984",
+            "11584",
+            "5892",
+            "11635",
+            "2449",
+            "10859",
+            "8112",
+            "11533",
+            "TB"
+          ],
+          "warnings": []
+        },
+        {
+          "baseline_projection": 134.02,
+          "known_projected_points": 134.02,
+          "manager_name": "NeilCarlson",
+          "matchup_id": 1,
+          "opponent_roster_id": 4,
+          "owner_id": "1401026499263336448",
+          "projection_complete": true,
+          "roster_id": 5,
+          "rostered_players": [
+            {
+              "injury_status": null,
+              "player_id": "11563",
+              "player_name": "Bo Nix",
+              "position": "QB",
+              "projected_points": 16.83,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DEN"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "12490",
+              "player_name": "Bhayshul Tuten",
+              "position": "RB",
+              "projected_points": 14.0,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "JAX"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12514",
+              "player_name": "Emeka Egbuka",
+              "position": "WR",
+              "projected_points": 9.99,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "TB"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13968",
+              "player_name": "Drew Stevens",
+              "position": "K",
+              "projected_points": 8.4,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "WAS"
+            },
+            {
+              "injury_status": null,
+              "player_id": "3163",
+              "player_name": "Jared Goff",
+              "position": "QB",
+              "projected_points": 19.45,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "4983",
+              "player_name": "DJ Moore",
+              "position": "WR",
+              "projected_points": 12.87,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "BUF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "5967",
+              "player_name": "Tony Pollard",
+              "position": "RB",
+              "projected_points": 14.68,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "TEN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6790",
+              "player_name": "D'Andre Swift",
+              "position": "RB",
+              "projected_points": 15.13,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7564",
+              "player_name": "Ja'Marr Chase",
+              "position": "WR",
+              "projected_points": 17.62,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7569",
+              "player_name": "Nico Collins",
+              "position": "WR",
+              "projected_points": 14.8,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "HOU"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8151",
+              "player_name": "Kenneth Walker III",
+              "position": "RB",
+              "projected_points": 17.18,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "KC"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "9480",
+              "player_name": "Brenton Strange",
+              "position": "TE",
+              "projected_points": 8.45,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "JAX"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9488",
+              "player_name": "Jaxon Smith-Njigba",
+              "position": "WR",
+              "projected_points": 27.54,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "SEA"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9997",
+              "player_name": "Zay Flowers",
+              "position": "WR",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "BAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "SF",
+              "player_name": "San Francisco 49ers",
+              "position": "DEF",
+              "projected_points": 7.95,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "SF"
+            }
+          ],
+          "special_projection_notes": [],
+          "starters": [
+            {
+              "injury_status": null,
+              "player_id": "3163",
+              "player_name": "Jared Goff",
+              "position": "QB",
+              "projected_points": 19.45,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 1,
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6790",
+              "player_name": "D'Andre Swift",
+              "position": "RB",
+              "projected_points": 15.13,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 2,
+              "team": "CHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "5967",
+              "player_name": "Tony Pollard",
+              "position": "RB",
+              "projected_points": 14.68,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 3,
+              "team": "TEN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7569",
+              "player_name": "Nico Collins",
+              "position": "WR",
+              "projected_points": 14.8,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 4,
+              "team": "HOU"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7564",
+              "player_name": "Ja'Marr Chase",
+              "position": "WR",
+              "projected_points": 17.62,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 5,
+              "team": "CIN"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "9480",
+              "player_name": "Brenton Strange",
+              "position": "TE",
+              "projected_points": 8.45,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 6,
+              "team": "JAX"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9488",
+              "player_name": "Jaxon Smith-Njigba",
+              "position": "WR",
+              "projected_points": 27.54,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 7,
+              "team": "SEA"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13968",
+              "player_name": "Drew Stevens",
+              "position": "K",
+              "projected_points": 8.4,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 8,
+              "team": "WAS"
+            },
+            {
+              "injury_status": null,
+              "player_id": "SF",
+              "player_name": "San Francisco 49ers",
+              "position": "DEF",
+              "projected_points": 7.95,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 9,
+              "team": "SF"
+            }
+          ],
+          "starters_raw": [
+            "3163",
+            "6790",
+            "5967",
+            "7569",
+            "7564",
+            "9480",
+            "9488",
+            "13968",
+            "SF"
+          ],
+          "warnings": []
+        },
+        {
+          "baseline_projection": 128.74,
+          "known_projected_points": 128.74,
+          "manager_name": "tlt292001",
+          "matchup_id": 2,
+          "opponent_roster_id": 8,
+          "owner_id": "1401224768325230592",
+          "projection_complete": true,
+          "roster_id": 6,
+          "rostered_players": [
+            {
+              "injury_status": "Questionable",
+              "player_id": "11632",
+              "player_name": "Malik Nabers",
+              "position": "WR",
+              "projected_points": 15.16,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "NYG"
+            },
+            {
+              "injury_status": null,
+              "player_id": "1166",
+              "player_name": "Kirk Cousins",
+              "position": "QB",
+              "projected_points": 17.31,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "MIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11786",
+              "player_name": "Cam Little",
+              "position": "K",
+              "projected_points": 8.18,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "JAX"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12519",
+              "player_name": "Luther Burden III",
+              "position": "WR",
+              "projected_points": 15.04,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "4199",
+              "player_name": "Aaron Jones Sr.",
+              "position": "RB",
+              "projected_points": 11.81,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "MIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "5189",
+              "player_name": "Eddy Pineiro",
+              "position": "K",
+              "projected_points": 7.71,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "SF"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "5850",
+              "player_name": "Josh Jacobs",
+              "position": "RB",
+              "projected_points": 12.68,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "GB"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6786",
+              "player_name": "CeeDee Lamb",
+              "position": "WR",
+              "projected_points": 17.78,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7523",
+              "player_name": "Trevor Lawrence",
+              "position": "QB",
+              "projected_points": 17.38,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "JAX"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7594",
+              "player_name": "Chuba Hubbard",
+              "position": "RB",
+              "projected_points": 15.36,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CAR"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8130",
+              "player_name": "Trey McBride",
+              "position": "TE",
+              "projected_points": 15.43,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "ARI"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "8138",
+              "player_name": "James Cook III",
+              "position": "RB",
+              "projected_points": 18.6,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "BUF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8228",
+              "player_name": "Jaylen Warren",
+              "position": "RB",
+              "projected_points": 13.14,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "PIT"
+            },
+            {
+              "injury_status": null,
+              "player_id": "DEN",
+              "player_name": "Denver Broncos",
+              "position": "DEF",
+              "projected_points": 12.46,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DEN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "HOU",
+              "player_name": "Houston Texans",
+              "position": "DEF",
+              "projected_points": 7.71,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "HOU"
+            }
+          ],
+          "special_projection_notes": [],
+          "starters": [
+            {
+              "injury_status": null,
+              "player_id": "7523",
+              "player_name": "Trevor Lawrence",
+              "position": "QB",
+              "projected_points": 17.38,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 1,
+              "team": "JAX"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "8138",
+              "player_name": "James Cook III",
+              "position": "RB",
+              "projected_points": 18.6,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 2,
+              "team": "BUF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7594",
+              "player_name": "Chuba Hubbard",
+              "position": "RB",
+              "projected_points": 15.36,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 3,
+              "team": "CAR"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "11632",
+              "player_name": "Malik Nabers",
+              "position": "WR",
+              "projected_points": 15.16,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 4,
+              "team": "NYG"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6786",
+              "player_name": "CeeDee Lamb",
+              "position": "WR",
+              "projected_points": 17.78,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 5,
+              "team": "DAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8130",
+              "player_name": "Trey McBride",
+              "position": "TE",
+              "projected_points": 15.43,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 6,
+              "team": "ARI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8228",
+              "player_name": "Jaylen Warren",
+              "position": "RB",
+              "projected_points": 13.14,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 7,
+              "team": "PIT"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11786",
+              "player_name": "Cam Little",
+              "position": "K",
+              "projected_points": 8.18,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 8,
+              "team": "JAX"
+            },
+            {
+              "injury_status": null,
+              "player_id": "HOU",
+              "player_name": "Houston Texans",
+              "position": "DEF",
+              "projected_points": 7.71,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 9,
+              "team": "HOU"
+            }
+          ],
+          "starters_raw": [
+            "7523",
+            "8138",
+            "7594",
+            "11632",
+            "6786",
+            "8130",
+            "8228",
+            "11786",
+            "HOU"
+          ],
+          "warnings": []
+        },
+        {
+          "baseline_projection": 57.82,
+          "known_projected_points": 57.82,
+          "manager_name": "sofiacaballero",
+          "matchup_id": 3,
+          "opponent_roster_id": 1,
+          "owner_id": "1401258645831839744",
+          "projection_complete": true,
+          "roster_id": 7,
+          "rostered_players": [
+            {
+              "injury_status": null,
+              "player_id": "10236",
+              "player_name": "Dalton Kincaid",
+              "position": "TE",
+              "projected_points": 9.61,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "BUF"
+            },
+            {
+              "injury_status": "Out",
+              "player_id": "11564",
+              "player_name": "Drake Maye",
+              "position": "QB",
+              "projected_points": 0.0,
+              "projection_reason": "Sleeper reports injury_status='Out' and provides no pts_ppr value.",
+              "projection_source": "sleeper_out_zero",
+              "team": "NE"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11620",
+              "player_name": "Rome Odunze",
+              "position": "WR",
+              "projected_points": 12.39,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11792",
+              "player_name": "Will Reichard",
+              "position": "K",
+              "projected_points": 9.6,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "MIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12512",
+              "player_name": "Quinshon Judkins",
+              "position": "RB",
+              "projected_points": 11.68,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CLE"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "13298",
+              "player_name": "KC Concepcion Jr.",
+              "position": "WR",
+              "projected_points": 10.37,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CLE"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13545",
+              "player_name": "Trey Smack",
+              "position": "K",
+              "projected_points": 8.25,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "GB"
+            },
+            {
+              "injury_status": "IR",
+              "player_id": "2133",
+              "player_name": "Davante Adams",
+              "position": "WR",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "LAR"
+            },
+            {
+              "injury_status": null,
+              "player_id": "3198",
+              "player_name": "Derrick Henry",
+              "position": "RB",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "BAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "421",
+              "player_name": "Matthew Stafford",
+              "position": "QB",
+              "projected_points": 13.21,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "LAR"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6813",
+              "player_name": "Jonathan Taylor",
+              "position": "RB",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "IND"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "7525",
+              "player_name": "DeVonta Smith",
+              "position": "WR",
+              "projected_points": 15.31,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "PHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7553",
+              "player_name": "Kyle Pitts Sr.",
+              "position": "TE",
+              "projected_points": 10.01,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "ATL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8137",
+              "player_name": "George Pickens",
+              "position": "WR",
+              "projected_points": 13.64,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9753",
+              "player_name": "Zach Charbonnet",
+              "position": "RB",
+              "projected_points": 14.6,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "SEA"
+            },
+            {
+              "injury_status": null,
+              "player_id": "BAL",
+              "player_name": "Baltimore Ravens",
+              "position": "DEF",
+              "projected_points": 0.0,
+              "projection_reason": "No weekly projection record was found; missing projections are treated as 0.0.",
+              "projection_source": "missing_projection_zero",
+              "team": "BAL"
+            }
+          ],
+          "special_projection_notes": [
+            {
+              "player_id": "11564",
+              "player_name": "Drake Maye",
+              "projected_points": 0.0,
+              "projection_reason": "Sleeper reports injury_status='Out' and provides no pts_ppr value.",
+              "projection_source": "sleeper_out_zero",
+              "slot": 1
+            },
+            {
+              "player_id": "6813",
+              "player_name": "Jonathan Taylor",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "slot": 2
+            },
+            {
+              "player_id": "3198",
+              "player_name": "Derrick Henry",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "slot": 3
+            },
+            {
+              "player_id": "BAL",
+              "player_name": "Baltimore Ravens",
+              "projected_points": 0.0,
+              "projection_reason": "No weekly projection record was found; missing projections are treated as 0.0.",
+              "projection_source": "missing_projection_zero",
+              "slot": 9
+            }
+          ],
+          "starters": [
+            {
+              "injury_status": "Out",
+              "player_id": "11564",
+              "player_name": "Drake Maye",
+              "position": "QB",
+              "projected_points": 0.0,
+              "projection_reason": "Sleeper reports injury_status='Out' and provides no pts_ppr value.",
+              "projection_source": "sleeper_out_zero",
+              "slot": 1,
+              "team": "NE"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6813",
+              "player_name": "Jonathan Taylor",
+              "position": "RB",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "slot": 2,
+              "team": "IND"
+            },
+            {
+              "injury_status": null,
+              "player_id": "3198",
+              "player_name": "Derrick Henry",
+              "position": "RB",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "slot": 3,
+              "team": "BAL"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "13298",
+              "player_name": "KC Concepcion Jr.",
+              "position": "WR",
+              "projected_points": 10.37,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 4,
+              "team": "CLE"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8137",
+              "player_name": "George Pickens",
+              "position": "WR",
+              "projected_points": 13.64,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 5,
+              "team": "DAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "10236",
+              "player_name": "Dalton Kincaid",
+              "position": "TE",
+              "projected_points": 9.61,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 6,
+              "team": "BUF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9753",
+              "player_name": "Zach Charbonnet",
+              "position": "RB",
+              "projected_points": 14.6,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 7,
+              "team": "SEA"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11792",
+              "player_name": "Will Reichard",
+              "position": "K",
+              "projected_points": 9.6,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 8,
+              "team": "MIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "BAL",
+              "player_name": "Baltimore Ravens",
+              "position": "DEF",
+              "projected_points": 0.0,
+              "projection_reason": "No weekly projection record was found; missing projections are treated as 0.0.",
+              "projection_source": "missing_projection_zero",
+              "slot": 9,
+              "team": "BAL"
+            }
+          ],
+          "starters_raw": [
+            "11564",
+            "6813",
+            "3198",
+            "13298",
+            "8137",
+            "10236",
+            "9753",
+            "11792",
+            "BAL"
+          ],
+          "warnings": []
+        },
+        {
+          "baseline_projection": 103.00999999999999,
+          "known_projected_points": 103.00999999999999,
+          "manager_name": "AGCallinAudible",
+          "matchup_id": 2,
+          "opponent_roster_id": 6,
+          "owner_id": "1401274775250141184",
+          "projection_complete": true,
+          "roster_id": 8,
+          "rostered_players": [
+            {
+              "injury_status": null,
+              "player_id": "11566",
+              "player_name": "Jayden Daniels",
+              "position": "QB",
+              "projected_points": 20.13,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "WAS"
+            },
+            {
+              "injury_status": "Out",
+              "player_id": "11604",
+              "player_name": "Brock Bowers",
+              "position": "TE",
+              "projected_points": 0.0,
+              "projection_reason": "Sleeper reports injury_status='Out' and provides no pts_ppr value.",
+              "projection_source": "sleeper_out_zero",
+              "team": "LV"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "11628",
+              "player_name": "Marvin Harrison Jr.",
+              "position": "WR",
+              "projected_points": 6.24,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "HOU"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "12481",
+              "player_name": "Cam Skattebo",
+              "position": "RB",
+              "projected_points": 9.27,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "NYG"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12526",
+              "player_name": "Tetairoa McMillan",
+              "position": "WR",
+              "projected_points": 13.41,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CAR"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "13279",
+              "player_name": "Carnell Tate",
+              "position": "WR",
+              "projected_points": 13.94,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "TEN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "3451",
+              "player_name": "Ka'imi Fairbairn",
+              "position": "K",
+              "projected_points": 8.58,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "HOU"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "4866",
+              "player_name": "Saquon Barkley",
+              "position": "RB",
+              "projected_points": 10.57,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "PHI"
+            },
+            {
+              "injury_status": "IR",
+              "player_id": "4881",
+              "player_name": "Lamar Jackson",
+              "position": "QB",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "BAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "5045",
+              "player_name": "Courtland Sutton",
+              "position": "WR",
+              "projected_points": 6.03,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DEN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7547",
+              "player_name": "Amon-Ra St. Brown",
+              "position": "WR",
+              "projected_points": 21.08,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7611",
+              "player_name": "Rhamondre Stevenson",
+              "position": "RB",
+              "projected_points": 14.11,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "NE"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7839",
+              "player_name": "Evan McPherson",
+              "position": "K",
+              "projected_points": 8.27,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8131",
+              "player_name": "Isaiah Likely",
+              "position": "TE",
+              "projected_points": 13.88,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "NYG"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8146",
+              "player_name": "Garrett Wilson",
+              "position": "WR",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "NYJ"
+            },
+            {
+              "injury_status": null,
+              "player_id": "KC",
+              "player_name": "Kansas City Chiefs",
+              "position": "DEF",
+              "projected_points": 6.4,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "KC"
+            }
+          ],
+          "special_projection_notes": [
+            {
+              "player_id": "8146",
+              "player_name": "Garrett Wilson",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "slot": 7
+            }
+          ],
+          "starters": [
+            {
+              "injury_status": null,
+              "player_id": "11566",
+              "player_name": "Jayden Daniels",
+              "position": "QB",
+              "projected_points": 20.13,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 1,
+              "team": "WAS"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "12481",
+              "player_name": "Cam Skattebo",
+              "position": "RB",
+              "projected_points": 9.27,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 2,
+              "team": "NYG"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "4866",
+              "player_name": "Saquon Barkley",
+              "position": "RB",
+              "projected_points": 10.57,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 3,
+              "team": "PHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7547",
+              "player_name": "Amon-Ra St. Brown",
+              "position": "WR",
+              "projected_points": 21.08,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 4,
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12526",
+              "player_name": "Tetairoa McMillan",
+              "position": "WR",
+              "projected_points": 13.41,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 5,
+              "team": "CAR"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8131",
+              "player_name": "Isaiah Likely",
+              "position": "TE",
+              "projected_points": 13.88,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 6,
+              "team": "NYG"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8146",
+              "player_name": "Garrett Wilson",
+              "position": "WR",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "slot": 7,
+              "team": "NYJ"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7839",
+              "player_name": "Evan McPherson",
+              "position": "K",
+              "projected_points": 8.27,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 8,
+              "team": "CIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "KC",
+              "player_name": "Kansas City Chiefs",
+              "position": "DEF",
+              "projected_points": 6.4,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 9,
+              "team": "KC"
+            }
+          ],
+          "starters_raw": [
+            "11566",
+            "12481",
+            "4866",
+            "7547",
+            "12526",
+            "8131",
+            "8146",
+            "7839",
+            "KC"
+          ],
+          "warnings": []
+        }
+      ],
+      "tier": 2,
+      "warnings": []
+    },
+    "goats": {
+      "league_id": "1400610465024839680",
+      "league_key": "goats",
+      "matchups": [
+        {
+          "matchup_id": 1,
+          "projection_lead": {
+            "leader_manager_name": "Porter1511",
+            "leader_roster_id": 9,
+            "margin": 10.449999999999989,
+            "tied": false
+          },
+          "team_a": {
+            "manager_name": "DrewWright17",
+            "projection": 111.95,
+            "roster_id": 2
+          },
+          "team_b": {
+            "manager_name": "Porter1511",
+            "projection": 122.39999999999999,
+            "roster_id": 9
+          }
+        },
+        {
+          "matchup_id": 2,
+          "projection_lead": {
+            "leader_manager_name": "timmassie",
+            "leader_roster_id": 1,
+            "margin": 16.999999999999986,
+            "tied": false
+          },
+          "team_a": {
+            "manager_name": "timmassie",
+            "projection": 113.30999999999999,
+            "roster_id": 1
+          },
+          "team_b": {
+            "manager_name": "JBThink",
+            "projection": 96.31,
+            "roster_id": 10
+          }
+        },
+        {
+          "matchup_id": 3,
+          "projection_lead": {
+            "leader_manager_name": "rachelknowssports",
+            "leader_roster_id": 6,
+            "margin": 16.569999999999965,
+            "tied": false
+          },
+          "team_a": {
+            "manager_name": "shawnthegoat33",
+            "projection": 118.79000000000002,
+            "roster_id": 5
+          },
+          "team_b": {
+            "manager_name": "rachelknowssports",
+            "projection": 135.35999999999999,
+            "roster_id": 6
+          }
+        },
+        {
+          "matchup_id": 4,
+          "projection_lead": {
+            "leader_manager_name": "BF14",
+            "leader_roster_id": 7,
+            "margin": 13.23999999999998,
+            "tied": false
+          },
+          "team_a": {
+            "manager_name": "jevinjensen",
+            "projection": 127.06,
+            "roster_id": 4
+          },
+          "team_b": {
+            "manager_name": "BF14",
+            "projection": 140.29999999999998,
+            "roster_id": 7
+          }
+        },
+        {
+          "matchup_id": 5,
+          "projection_lead": {
+            "leader_manager_name": "Hendrick82",
+            "leader_roster_id": 8,
+            "margin": 0.44000000000001194,
+            "tied": false
+          },
+          "team_a": {
+            "manager_name": "pdearani",
+            "projection": 116.6,
+            "roster_id": 3
+          },
+          "team_b": {
+            "manager_name": "Hendrick82",
+            "projection": 117.04,
+            "roster_id": 8
+          }
+        }
+      ],
+      "name": "GOATs",
+      "projection_method": {
+        "category": "proj",
+        "exact_league_scoring": false,
+        "point_field": "pts_ppr",
+        "provider": "Sleeper unofficial projection feed"
+      },
+      "rules": {
+        "league_id": "1400610465024839680",
+        "name": "GOATs",
+        "playoff_spots": 8,
+        "relegation_spots": 2,
+        "tier": 1
+      },
+      "teams": [
+        {
+          "baseline_projection": 113.30999999999999,
+          "known_projected_points": 113.30999999999999,
+          "manager_name": "timmassie",
+          "matchup_id": 2,
+          "opponent_roster_id": 10,
+          "owner_id": "1394010747419234304",
+          "projection_complete": true,
+          "roster_id": 1,
+          "rostered_players": [
+            {
+              "injury_status": "Questionable",
+              "player_id": "11632",
+              "player_name": "Malik Nabers",
+              "position": "WR",
+              "projected_points": 15.16,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "NYG"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11646",
+              "player_name": "Jalen Coker",
+              "position": "WR",
+              "projected_points": 11.57,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CAR"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "12506",
+              "player_name": "Harold Fannin Jr.",
+              "position": "TE",
+              "projected_points": 10.87,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CLE"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12534",
+              "player_name": "Kyle Monangai",
+              "position": "RB",
+              "projected_points": 6.94,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CHI"
+            },
+            {
+              "injury_status": "Out",
+              "player_id": "13276",
+              "player_name": "Omar Cooper Jr.",
+              "position": "WR",
+              "projected_points": 0.0,
+              "projection_reason": "Sleeper reports injury_status='Out' and provides no pts_ppr value.",
+              "projection_source": "sleeper_out_zero",
+              "team": "NYJ"
+            },
+            {
+              "injury_status": null,
+              "player_id": "3163",
+              "player_name": "Jared Goff",
+              "position": "QB",
+              "projected_points": 19.45,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "3451",
+              "player_name": "Ka'imi Fairbairn",
+              "position": "K",
+              "projected_points": 8.58,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "HOU"
+            },
+            {
+              "injury_status": null,
+              "player_id": "4217",
+              "player_name": "George Kittle",
+              "position": "TE",
+              "projected_points": 13.27,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "SF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "4983",
+              "player_name": "DJ Moore",
+              "position": "WR",
+              "projected_points": 12.87,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "BUF"
+            },
+            {
+              "injury_status": "IR",
+              "player_id": "5859",
+              "player_name": "A.J. Brown",
+              "position": "WR",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "NE"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6813",
+              "player_name": "Jonathan Taylor",
+              "position": "RB",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "IND"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7523",
+              "player_name": "Trevor Lawrence",
+              "position": "QB",
+              "projected_points": 17.38,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "JAX"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7588",
+              "player_name": "Javonte Williams",
+              "position": "RB",
+              "projected_points": 13.85,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DAL"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "8167",
+              "player_name": "Christian Watson",
+              "position": "WR",
+              "projected_points": 16.95,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "GB"
+            },
+            {
+              "injury_status": null,
+              "player_id": "GB",
+              "player_name": "Green Bay Packers",
+              "position": "DEF",
+              "projected_points": 8.24,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "GB"
+            }
+          ],
+          "special_projection_notes": [],
+          "starters": [
+            {
+              "injury_status": null,
+              "player_id": "3163",
+              "player_name": "Jared Goff",
+              "position": "QB",
+              "projected_points": 19.45,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 1,
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7588",
+              "player_name": "Javonte Williams",
+              "position": "RB",
+              "projected_points": 13.85,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 2,
+              "team": "DAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12534",
+              "player_name": "Kyle Monangai",
+              "position": "RB",
+              "projected_points": 6.94,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 3,
+              "team": "CHI"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "11632",
+              "player_name": "Malik Nabers",
+              "position": "WR",
+              "projected_points": 15.16,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 4,
+              "team": "NYG"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "8167",
+              "player_name": "Christian Watson",
+              "position": "WR",
+              "projected_points": 16.95,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 5,
+              "team": "GB"
+            },
+            {
+              "injury_status": null,
+              "player_id": "4217",
+              "player_name": "George Kittle",
+              "position": "TE",
+              "projected_points": 13.27,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 6,
+              "team": "SF"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "12506",
+              "player_name": "Harold Fannin Jr.",
+              "position": "TE",
+              "projected_points": 10.87,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 7,
+              "team": "CLE"
+            },
+            {
+              "injury_status": null,
+              "player_id": "3451",
+              "player_name": "Ka'imi Fairbairn",
+              "position": "K",
+              "projected_points": 8.58,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 8,
+              "team": "HOU"
+            },
+            {
+              "injury_status": null,
+              "player_id": "GB",
+              "player_name": "Green Bay Packers",
+              "position": "DEF",
+              "projected_points": 8.24,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 9,
+              "team": "GB"
+            }
+          ],
+          "starters_raw": [
+            "3163",
+            "7588",
+            "12534",
+            "11632",
+            "8167",
+            "4217",
+            "12506",
+            "3451",
+            "GB"
+          ],
+          "warnings": []
+        },
+        {
+          "baseline_projection": 111.95,
+          "known_projected_points": 111.95,
+          "manager_name": "DrewWright17",
+          "matchup_id": 1,
+          "opponent_roster_id": 9,
+          "owner_id": "1400616770796056576",
+          "projection_complete": true,
+          "roster_id": 2,
+          "rostered_players": [
+            {
+              "injury_status": null,
+              "player_id": "11557",
+              "player_name": "Joe Milton",
+              "position": "QB",
+              "projected_points": 15.36,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "PHI"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "12501",
+              "player_name": "Matthew Golden",
+              "position": "WR",
+              "projected_points": 16.86,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "GB"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12507",
+              "player_name": "Omarion Hampton",
+              "position": "RB",
+              "projected_points": 12.8,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "LAC"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12526",
+              "player_name": "Tetairoa McMillan",
+              "position": "WR",
+              "projected_points": 13.41,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CAR"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12533",
+              "player_name": "Jacory Croskey-Merritt",
+              "position": "RB",
+              "projected_points": 10.76,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "WAS"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13322",
+              "player_name": "Sam Roush",
+              "position": "TE",
+              "projected_points": 7.09,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13337",
+              "player_name": "Emmett Johnson",
+              "position": "RB",
+              "projected_points": 7.57,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "KC"
+            },
+            {
+              "injury_status": null,
+              "player_id": "1433",
+              "player_name": "Brandon McManus",
+              "position": "K",
+              "projected_points": 7.39,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "LAR"
+            },
+            {
+              "injury_status": null,
+              "player_id": "3198",
+              "player_name": "Derrick Henry",
+              "position": "RB",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "BAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "4046",
+              "player_name": "Patrick Mahomes",
+              "position": "QB",
+              "projected_points": 17.83,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "KC"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7543",
+              "player_name": "Travis Etienne Jr.",
+              "position": "RB",
+              "projected_points": 10.87,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "NO"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7564",
+              "player_name": "Ja'Marr Chase",
+              "position": "WR",
+              "projected_points": 17.62,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CIN"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "9480",
+              "player_name": "Brenton Strange",
+              "position": "TE",
+              "projected_points": 8.45,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "JAX"
+            },
+            {
+              "injury_status": null,
+              "player_id": "BUF",
+              "player_name": "Buffalo Bills",
+              "position": "DEF",
+              "projected_points": 8.76,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "BUF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "JAX",
+              "player_name": "Jacksonville Jaguars",
+              "position": "DEF",
+              "projected_points": 5.75,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "JAX"
+            }
+          ],
+          "special_projection_notes": [],
+          "starters": [
+            {
+              "injury_status": null,
+              "player_id": "4046",
+              "player_name": "Patrick Mahomes",
+              "position": "QB",
+              "projected_points": 17.83,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 1,
+              "team": "KC"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12533",
+              "player_name": "Jacory Croskey-Merritt",
+              "position": "RB",
+              "projected_points": 10.76,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 2,
+              "team": "WAS"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7543",
+              "player_name": "Travis Etienne Jr.",
+              "position": "RB",
+              "projected_points": 10.87,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 3,
+              "team": "NO"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12526",
+              "player_name": "Tetairoa McMillan",
+              "position": "WR",
+              "projected_points": 13.41,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 4,
+              "team": "CAR"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7564",
+              "player_name": "Ja'Marr Chase",
+              "position": "WR",
+              "projected_points": 17.62,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 5,
+              "team": "CIN"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "9480",
+              "player_name": "Brenton Strange",
+              "position": "TE",
+              "projected_points": 8.45,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 6,
+              "team": "JAX"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "12501",
+              "player_name": "Matthew Golden",
+              "position": "WR",
+              "projected_points": 16.86,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 7,
+              "team": "GB"
+            },
+            {
+              "injury_status": null,
+              "player_id": "1433",
+              "player_name": "Brandon McManus",
+              "position": "K",
+              "projected_points": 7.39,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 8,
+              "team": "LAR"
+            },
+            {
+              "injury_status": null,
+              "player_id": "BUF",
+              "player_name": "Buffalo Bills",
+              "position": "DEF",
+              "projected_points": 8.76,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 9,
+              "team": "BUF"
+            }
+          ],
+          "starters_raw": [
+            "4046",
+            "12533",
+            "7543",
+            "12526",
+            "7564",
+            "9480",
+            "12501",
+            "1433",
+            "BUF"
+          ],
+          "warnings": []
+        },
+        {
+          "baseline_projection": 116.6,
+          "known_projected_points": 116.6,
+          "manager_name": "pdearani",
+          "matchup_id": 5,
+          "opponent_roster_id": 8,
+          "owner_id": "727320702549585920",
+          "projection_complete": true,
+          "roster_id": 3,
+          "rostered_players": [
+            {
+              "injury_status": null,
+              "player_id": "11539",
+              "player_name": "Jake Bates",
+              "position": "K",
+              "projected_points": 8.41,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11560",
+              "player_name": "Caleb Williams",
+              "position": "QB",
+              "projected_points": 17.73,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11586",
+              "player_name": "Blake Corum",
+              "position": "RB",
+              "projected_points": 14.31,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "LAR"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12519",
+              "player_name": "Luther Burden III",
+              "position": "WR",
+              "projected_points": 15.04,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12527",
+              "player_name": "Ashton Jeanty",
+              "position": "RB",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "LV"
+            },
+            {
+              "injury_status": "IR",
+              "player_id": "13287",
+              "player_name": "Jeremiyah Love",
+              "position": "RB",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "ARI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "5844",
+              "player_name": "T.J. Hockenson",
+              "position": "TE",
+              "projected_points": 10.69,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "MIN"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "5892",
+              "player_name": "David Montgomery",
+              "position": "RB",
+              "projected_points": 9.06,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "HOU"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7021",
+              "player_name": "Rico Dowdle",
+              "position": "RB",
+              "projected_points": 9.04,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "PIT"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7547",
+              "player_name": "Amon-Ra St. Brown",
+              "position": "WR",
+              "projected_points": 21.08,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7611",
+              "player_name": "Rhamondre Stevenson",
+              "position": "RB",
+              "projected_points": 14.11,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "NE"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8144",
+              "player_name": "Chris Olave",
+              "position": "WR",
+              "projected_points": 13.9,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "NO"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8146",
+              "player_name": "Garrett Wilson",
+              "position": "WR",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "NYJ"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9500",
+              "player_name": "Josh Downs",
+              "position": "WR",
+              "projected_points": 8.06,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "KC"
+            },
+            {
+              "injury_status": null,
+              "player_id": "KC",
+              "player_name": "Kansas City Chiefs",
+              "position": "DEF",
+              "projected_points": 6.4,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "KC"
+            }
+          ],
+          "special_projection_notes": [],
+          "starters": [
+            {
+              "injury_status": null,
+              "player_id": "11560",
+              "player_name": "Caleb Williams",
+              "position": "QB",
+              "projected_points": 17.73,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 1,
+              "team": "CHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7021",
+              "player_name": "Rico Dowdle",
+              "position": "RB",
+              "projected_points": 9.04,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 2,
+              "team": "PIT"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11586",
+              "player_name": "Blake Corum",
+              "position": "RB",
+              "projected_points": 14.31,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 3,
+              "team": "LAR"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7547",
+              "player_name": "Amon-Ra St. Brown",
+              "position": "WR",
+              "projected_points": 21.08,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 4,
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8144",
+              "player_name": "Chris Olave",
+              "position": "WR",
+              "projected_points": 13.9,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 5,
+              "team": "NO"
+            },
+            {
+              "injury_status": null,
+              "player_id": "5844",
+              "player_name": "T.J. Hockenson",
+              "position": "TE",
+              "projected_points": 10.69,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 6,
+              "team": "MIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12519",
+              "player_name": "Luther Burden III",
+              "position": "WR",
+              "projected_points": 15.04,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 7,
+              "team": "CHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11539",
+              "player_name": "Jake Bates",
+              "position": "K",
+              "projected_points": 8.41,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 8,
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "KC",
+              "player_name": "Kansas City Chiefs",
+              "position": "DEF",
+              "projected_points": 6.4,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 9,
+              "team": "KC"
+            }
+          ],
+          "starters_raw": [
+            "11560",
+            "7021",
+            "11586",
+            "7547",
+            "8144",
+            "5844",
+            "12519",
+            "11539",
+            "KC"
+          ],
+          "warnings": []
+        },
+        {
+          "baseline_projection": 127.06,
+          "known_projected_points": 127.06,
+          "manager_name": "jevinjensen",
+          "matchup_id": 4,
+          "opponent_roster_id": 7,
+          "owner_id": "1400617538072686592",
+          "projection_complete": true,
+          "roster_id": 4,
+          "rostered_players": [
+            {
+              "injury_status": null,
+              "player_id": "1166",
+              "player_name": "Kirk Cousins",
+              "position": "QB",
+              "projected_points": 17.31,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "MIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12185",
+              "player_name": "Spencer Shrader",
+              "position": "K",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "IND"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12512",
+              "player_name": "Quinshon Judkins",
+              "position": "RB",
+              "projected_points": 11.68,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CLE"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "13279",
+              "player_name": "Carnell Tate",
+              "position": "WR",
+              "projected_points": 13.94,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "TEN"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "13298",
+              "player_name": "KC Concepcion Jr.",
+              "position": "WR",
+              "projected_points": 10.37,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CLE"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13545",
+              "player_name": "Trey Smack",
+              "position": "K",
+              "projected_points": 8.25,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "GB"
+            },
+            {
+              "injury_status": null,
+              "player_id": "4034",
+              "player_name": "Christian McCaffrey",
+              "position": "RB",
+              "projected_points": 20.22,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "SF"
+            },
+            {
+              "injury_status": "IR",
+              "player_id": "4881",
+              "player_name": "Lamar Jackson",
+              "position": "QB",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "BAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "5967",
+              "player_name": "Tony Pollard",
+              "position": "RB",
+              "projected_points": 14.68,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "TEN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8112",
+              "player_name": "Drake London",
+              "position": "WR",
+              "projected_points": 18.09,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "ATL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8130",
+              "player_name": "Trey McBride",
+              "position": "TE",
+              "projected_points": 15.43,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "ARI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8210",
+              "player_name": "Chig Okonkwo",
+              "position": "TE",
+              "projected_points": 10.48,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "WAS"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9758",
+              "player_name": "C.J. Stroud",
+              "position": "QB",
+              "projected_points": 17.64,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "HOU"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9997",
+              "player_name": "Zay Flowers",
+              "position": "WR",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "BAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "NO",
+              "player_name": "New Orleans Saints",
+              "position": "DEF",
+              "projected_points": 5.52,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "NO"
+            },
+            {
+              "injury_status": null,
+              "player_id": "PIT",
+              "player_name": "Pittsburgh Steelers",
+              "position": "DEF",
+              "projected_points": 7.13,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "PIT"
+            }
+          ],
+          "special_projection_notes": [],
+          "starters": [
+            {
+              "injury_status": null,
+              "player_id": "9758",
+              "player_name": "C.J. Stroud",
+              "position": "QB",
+              "projected_points": 17.64,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 1,
+              "team": "HOU"
+            },
+            {
+              "injury_status": null,
+              "player_id": "5967",
+              "player_name": "Tony Pollard",
+              "position": "RB",
+              "projected_points": 14.68,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 2,
+              "team": "TEN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "4034",
+              "player_name": "Christian McCaffrey",
+              "position": "RB",
+              "projected_points": 20.22,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 3,
+              "team": "SF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8112",
+              "player_name": "Drake London",
+              "position": "WR",
+              "projected_points": 18.09,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 4,
+              "team": "ATL"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "13279",
+              "player_name": "Carnell Tate",
+              "position": "WR",
+              "projected_points": 13.94,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 5,
+              "team": "TEN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8130",
+              "player_name": "Trey McBride",
+              "position": "TE",
+              "projected_points": 15.43,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 6,
+              "team": "ARI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12512",
+              "player_name": "Quinshon Judkins",
+              "position": "RB",
+              "projected_points": 11.68,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 7,
+              "team": "CLE"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13545",
+              "player_name": "Trey Smack",
+              "position": "K",
+              "projected_points": 8.25,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 8,
+              "team": "GB"
+            },
+            {
+              "injury_status": null,
+              "player_id": "PIT",
+              "player_name": "Pittsburgh Steelers",
+              "position": "DEF",
+              "projected_points": 7.13,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 9,
+              "team": "PIT"
+            }
+          ],
+          "starters_raw": [
+            "9758",
+            "5967",
+            "4034",
+            "8112",
+            "13279",
+            "8130",
+            "12512",
+            "13545",
+            "PIT"
+          ],
+          "warnings": []
+        },
+        {
+          "baseline_projection": 118.79000000000002,
+          "known_projected_points": 118.79000000000002,
+          "manager_name": "shawnthegoat33",
+          "matchup_id": 3,
+          "opponent_roster_id": 6,
+          "owner_id": "864344801687101440",
+          "projection_complete": true,
+          "roster_id": 5,
+          "rostered_players": [
+            {
+              "injury_status": null,
+              "player_id": "11566",
+              "player_name": "Jayden Daniels",
+              "position": "QB",
+              "projected_points": 20.13,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "WAS"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11620",
+              "player_name": "Rome Odunze",
+              "position": "WR",
+              "projected_points": 12.39,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11786",
+              "player_name": "Cam Little",
+              "position": "K",
+              "projected_points": 8.18,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "JAX"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "12495",
+              "player_name": "Ollie Gordon II",
+              "position": "RB",
+              "projected_points": 9.69,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "MIA"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12518",
+              "player_name": "Tyler Warren",
+              "position": "TE",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "IND"
+            },
+            {
+              "injury_status": "IR",
+              "player_id": "2133",
+              "player_name": "Davante Adams",
+              "position": "WR",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "LAR"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "5850",
+              "player_name": "Josh Jacobs",
+              "position": "RB",
+              "projected_points": 12.68,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "GB"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "5872",
+              "player_name": "Deebo Samuel Sr.",
+              "position": "WR",
+              "projected_points": 8.88,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "SF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6786",
+              "player_name": "CeeDee Lamb",
+              "position": "WR",
+              "projected_points": 17.78,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7553",
+              "player_name": "Kyle Pitts Sr.",
+              "position": "TE",
+              "projected_points": 10.01,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "ATL"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "8138",
+              "player_name": "James Cook III",
+              "position": "RB",
+              "projected_points": 18.6,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "BUF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8150",
+              "player_name": "Kyren Williams",
+              "position": "RB",
+              "projected_points": 12.47,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "LAR"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8228",
+              "player_name": "Jaylen Warren",
+              "position": "RB",
+              "projected_points": 13.14,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "PIT"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9753",
+              "player_name": "Zach Charbonnet",
+              "position": "RB",
+              "projected_points": 14.6,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "SEA"
+            },
+            {
+              "injury_status": null,
+              "player_id": "CHI",
+              "player_name": "Chicago Bears",
+              "position": "DEF",
+              "projected_points": 7.0,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "LAR",
+              "player_name": "Los Angeles Rams",
+              "position": "DEF",
+              "projected_points": 6.09,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "LAR"
+            }
+          ],
+          "special_projection_notes": [],
+          "starters": [
+            {
+              "injury_status": null,
+              "player_id": "11566",
+              "player_name": "Jayden Daniels",
+              "position": "QB",
+              "projected_points": 20.13,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 1,
+              "team": "WAS"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "8138",
+              "player_name": "James Cook III",
+              "position": "RB",
+              "projected_points": 18.6,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 2,
+              "team": "BUF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8228",
+              "player_name": "Jaylen Warren",
+              "position": "RB",
+              "projected_points": 13.14,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 3,
+              "team": "PIT"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6786",
+              "player_name": "CeeDee Lamb",
+              "position": "WR",
+              "projected_points": 17.78,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 4,
+              "team": "DAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11620",
+              "player_name": "Rome Odunze",
+              "position": "WR",
+              "projected_points": 12.39,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 5,
+              "team": "CHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7553",
+              "player_name": "Kyle Pitts Sr.",
+              "position": "TE",
+              "projected_points": 10.01,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 6,
+              "team": "ATL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8150",
+              "player_name": "Kyren Williams",
+              "position": "RB",
+              "projected_points": 12.47,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 7,
+              "team": "LAR"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11786",
+              "player_name": "Cam Little",
+              "position": "K",
+              "projected_points": 8.18,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 8,
+              "team": "JAX"
+            },
+            {
+              "injury_status": null,
+              "player_id": "LAR",
+              "player_name": "Los Angeles Rams",
+              "position": "DEF",
+              "projected_points": 6.09,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 9,
+              "team": "LAR"
+            }
+          ],
+          "starters_raw": [
+            "11566",
+            "8138",
+            "8228",
+            "6786",
+            "11620",
+            "7553",
+            "8150",
+            "11786",
+            "LAR"
+          ],
+          "warnings": []
+        },
+        {
+          "baseline_projection": 135.35999999999999,
+          "known_projected_points": 135.35999999999999,
+          "manager_name": "rachelknowssports",
+          "matchup_id": 3,
+          "opponent_roster_id": 5,
+          "owner_id": "1400702422095007744",
+          "projection_complete": true,
+          "roster_id": 6,
+          "rostered_players": [
+            {
+              "injury_status": null,
+              "player_id": "10219",
+              "player_name": "Chris Rodriguez Jr.",
+              "position": "RB",
+              "projected_points": 7.29,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "JAX"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11533",
+              "player_name": "Brandon Aubrey",
+              "position": "K",
+              "projected_points": 8.26,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DAL"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "12490",
+              "player_name": "Bhayshul Tuten",
+              "position": "RB",
+              "projected_points": 14.0,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "JAX"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13281",
+              "player_name": "Jordyn Tyson",
+              "position": "WR",
+              "projected_points": 9.13,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "NO"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13345",
+              "player_name": "Jonah Coleman",
+              "position": "RB",
+              "projected_points": 17.39,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DEN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "4984",
+              "player_name": "Josh Allen",
+              "position": "QB",
+              "projected_points": 21.28,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "BUF"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "6801",
+              "player_name": "Tee Higgins",
+              "position": "WR",
+              "projected_points": 14.53,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6804",
+              "player_name": "Jordan Love",
+              "position": "QB",
+              "projected_points": 20.0,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "GB"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7526",
+              "player_name": "Jaylen Waddle",
+              "position": "WR",
+              "projected_points": 11.29,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DEN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8131",
+              "player_name": "Isaiah Likely",
+              "position": "TE",
+              "projected_points": 13.88,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "NYG"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8151",
+              "player_name": "Kenneth Walker III",
+              "position": "RB",
+              "projected_points": 17.18,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "KC"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9484",
+              "player_name": "Tucker Kraft",
+              "position": "TE",
+              "projected_points": 11.51,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "GB"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "9487",
+              "player_name": "Parker Washington",
+              "position": "WR",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "JAX"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9509",
+              "player_name": "Bijan Robinson",
+              "position": "RB",
+              "projected_points": 21.25,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "ATL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "DEN",
+              "player_name": "Denver Broncos",
+              "position": "DEF",
+              "projected_points": 12.46,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DEN"
+            }
+          ],
+          "special_projection_notes": [],
+          "starters": [
+            {
+              "injury_status": null,
+              "player_id": "4984",
+              "player_name": "Josh Allen",
+              "position": "QB",
+              "projected_points": 21.28,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 1,
+              "team": "BUF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9509",
+              "player_name": "Bijan Robinson",
+              "position": "RB",
+              "projected_points": 21.25,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 2,
+              "team": "ATL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13345",
+              "player_name": "Jonah Coleman",
+              "position": "RB",
+              "projected_points": 17.39,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 3,
+              "team": "DEN"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "6801",
+              "player_name": "Tee Higgins",
+              "position": "WR",
+              "projected_points": 14.53,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 4,
+              "team": "CIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13281",
+              "player_name": "Jordyn Tyson",
+              "position": "WR",
+              "projected_points": 9.13,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 5,
+              "team": "NO"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8131",
+              "player_name": "Isaiah Likely",
+              "position": "TE",
+              "projected_points": 13.88,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 6,
+              "team": "NYG"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8151",
+              "player_name": "Kenneth Walker III",
+              "position": "RB",
+              "projected_points": 17.18,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 7,
+              "team": "KC"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11533",
+              "player_name": "Brandon Aubrey",
+              "position": "K",
+              "projected_points": 8.26,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 8,
+              "team": "DAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "DEN",
+              "player_name": "Denver Broncos",
+              "position": "DEF",
+              "projected_points": 12.46,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 9,
+              "team": "DEN"
+            }
+          ],
+          "starters_raw": [
+            "4984",
+            "9509",
+            "13345",
+            "6801",
+            "13281",
+            "8131",
+            "8151",
+            "11533",
+            "DEN"
+          ],
+          "warnings": []
+        },
+        {
+          "baseline_projection": 140.29999999999998,
+          "known_projected_points": 140.29999999999998,
+          "manager_name": "BF14",
+          "matchup_id": 4,
+          "opponent_roster_id": 4,
+          "owner_id": "1400865076692406272",
+          "projection_complete": true,
+          "roster_id": 7,
+          "rostered_players": [
+            {
+              "injury_status": null,
+              "player_id": "11563",
+              "player_name": "Bo Nix",
+              "position": "QB",
+              "projected_points": 16.83,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DEN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11565",
+              "player_name": "J.J. McCarthy",
+              "position": "QB",
+              "projected_points": 14.58,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "NYG"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11584",
+              "player_name": "Bucky Irving",
+              "position": "RB",
+              "projected_points": 21.16,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "TB"
+            },
+            {
+              "injury_status": "Out",
+              "player_id": "11604",
+              "player_name": "Brock Bowers",
+              "position": "TE",
+              "projected_points": 0.0,
+              "projection_reason": "Sleeper reports injury_status='Out' and provides no pts_ppr value.",
+              "projection_source": "sleeper_out_zero",
+              "team": "LV"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "11628",
+              "player_name": "Marvin Harrison Jr.",
+              "position": "WR",
+              "projected_points": 6.24,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "HOU"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13294",
+              "player_name": "Makai Lemon",
+              "position": "WR",
+              "projected_points": 7.89,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "PHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "1466",
+              "player_name": "Travis Kelce",
+              "position": "TE",
+              "projected_points": 11.86,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "KC"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "5947",
+              "player_name": "Jakobi Meyers",
+              "position": "WR",
+              "projected_points": 10.58,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "JAX"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7569",
+              "player_name": "Nico Collins",
+              "position": "WR",
+              "projected_points": 14.8,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "HOU"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7594",
+              "player_name": "Chuba Hubbard",
+              "position": "RB",
+              "projected_points": 15.36,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CAR"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7839",
+              "player_name": "Evan McPherson",
+              "position": "K",
+              "projected_points": 8.27,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8148",
+              "player_name": "Jameson Williams",
+              "position": "WR",
+              "projected_points": 13.49,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DET"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "8183",
+              "player_name": "Brock Purdy",
+              "position": "QB",
+              "projected_points": 19.92,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "SF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9221",
+              "player_name": "Jahmyr Gibbs",
+              "position": "RB",
+              "projected_points": 27.49,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "SF",
+              "player_name": "San Francisco 49ers",
+              "position": "DEF",
+              "projected_points": 7.95,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "SF"
+            }
+          ],
+          "special_projection_notes": [],
+          "starters": [
+            {
+              "injury_status": "Questionable",
+              "player_id": "8183",
+              "player_name": "Brock Purdy",
+              "position": "QB",
+              "projected_points": 19.92,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 1,
+              "team": "SF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9221",
+              "player_name": "Jahmyr Gibbs",
+              "position": "RB",
+              "projected_points": 27.49,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 2,
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11584",
+              "player_name": "Bucky Irving",
+              "position": "RB",
+              "projected_points": 21.16,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 3,
+              "team": "TB"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8148",
+              "player_name": "Jameson Williams",
+              "position": "WR",
+              "projected_points": 13.49,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 4,
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7569",
+              "player_name": "Nico Collins",
+              "position": "WR",
+              "projected_points": 14.8,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 5,
+              "team": "HOU"
+            },
+            {
+              "injury_status": null,
+              "player_id": "1466",
+              "player_name": "Travis Kelce",
+              "position": "TE",
+              "projected_points": 11.86,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 6,
+              "team": "KC"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7594",
+              "player_name": "Chuba Hubbard",
+              "position": "RB",
+              "projected_points": 15.36,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 7,
+              "team": "CAR"
+            },
+            {
+              "injury_status": null,
+              "player_id": "7839",
+              "player_name": "Evan McPherson",
+              "position": "K",
+              "projected_points": 8.27,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 8,
+              "team": "CIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "SF",
+              "player_name": "San Francisco 49ers",
+              "position": "DEF",
+              "projected_points": 7.95,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 9,
+              "team": "SF"
+            }
+          ],
+          "starters_raw": [
+            "8183",
+            "9221",
+            "11584",
+            "8148",
+            "7569",
+            "1466",
+            "7594",
+            "7839",
+            "SF"
+          ],
+          "warnings": []
+        },
+        {
+          "baseline_projection": 117.04,
+          "known_projected_points": 117.04,
+          "manager_name": "Hendrick82",
+          "matchup_id": 5,
+          "opponent_roster_id": 3,
+          "owner_id": "1400973479599165449",
+          "projection_complete": true,
+          "roster_id": 8,
+          "rostered_players": [
+            {
+              "injury_status": "IR",
+              "player_id": "10232",
+              "player_name": "Michael Wilson",
+              "position": "WR",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "ARI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "10859",
+              "player_name": "Sam LaPorta",
+              "position": "TE",
+              "projected_points": 12.76,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DET"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11635",
+              "player_name": "Ladd McConkey",
+              "position": "WR",
+              "projected_points": 10.99,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "LAC"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13968",
+              "player_name": "Drew Stevens",
+              "position": "K",
+              "projected_points": 8.4,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "WAS"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "2216",
+              "player_name": "Mike Evans",
+              "position": "WR",
+              "projected_points": 15.38,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "SF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "3294",
+              "player_name": "Dak Prescott",
+              "position": "QB",
+              "projected_points": 15.33,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "4199",
+              "player_name": "Aaron Jones Sr.",
+              "position": "RB",
+              "projected_points": 11.81,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "MIN"
+            },
+            {
+              "injury_status": "Doubtful",
+              "player_id": "5022",
+              "player_name": "Dallas Goedert",
+              "position": "TE",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "PHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "5995",
+              "player_name": "Justice Hill",
+              "position": "RB",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "BAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6790",
+              "player_name": "D'Andre Swift",
+              "position": "RB",
+              "projected_points": 15.13,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6794",
+              "player_name": "Justin Jefferson",
+              "position": "WR",
+              "projected_points": 17.34,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "MIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6806",
+              "player_name": "J.K. Dobbins",
+              "position": "RB",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": null
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "7525",
+              "player_name": "DeVonta Smith",
+              "position": "WR",
+              "projected_points": 15.31,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "PHI"
+            },
+            {
+              "injury_status": "IR",
+              "player_id": "9226",
+              "player_name": "De'Von Achane",
+              "position": "RB",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "MIA"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9754",
+              "player_name": "Quentin Johnston",
+              "position": "WR",
+              "projected_points": 6.15,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "LAC"
+            },
+            {
+              "injury_status": null,
+              "player_id": "CLE",
+              "player_name": "Cleveland Browns",
+              "position": "DEF",
+              "projected_points": 5.58,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CLE"
+            }
+          ],
+          "special_projection_notes": [],
+          "starters": [
+            {
+              "injury_status": null,
+              "player_id": "3294",
+              "player_name": "Dak Prescott",
+              "position": "QB",
+              "projected_points": 15.33,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 1,
+              "team": "DAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "4199",
+              "player_name": "Aaron Jones Sr.",
+              "position": "RB",
+              "projected_points": 11.81,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 2,
+              "team": "MIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6790",
+              "player_name": "D'Andre Swift",
+              "position": "RB",
+              "projected_points": 15.13,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 3,
+              "team": "CHI"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "7525",
+              "player_name": "DeVonta Smith",
+              "position": "WR",
+              "projected_points": 15.31,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 4,
+              "team": "PHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6794",
+              "player_name": "Justin Jefferson",
+              "position": "WR",
+              "projected_points": 17.34,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 5,
+              "team": "MIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "10859",
+              "player_name": "Sam LaPorta",
+              "position": "TE",
+              "projected_points": 12.76,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 6,
+              "team": "DET"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "2216",
+              "player_name": "Mike Evans",
+              "position": "WR",
+              "projected_points": 15.38,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 7,
+              "team": "SF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13968",
+              "player_name": "Drew Stevens",
+              "position": "K",
+              "projected_points": 8.4,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 8,
+              "team": "WAS"
+            },
+            {
+              "injury_status": null,
+              "player_id": "CLE",
+              "player_name": "Cleveland Browns",
+              "position": "DEF",
+              "projected_points": 5.58,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 9,
+              "team": "CLE"
+            }
+          ],
+          "starters_raw": [
+            "3294",
+            "4199",
+            "6790",
+            "7525",
+            "6794",
+            "10859",
+            "2216",
+            "13968",
+            "CLE"
+          ],
+          "warnings": []
+        },
+        {
+          "baseline_projection": 122.39999999999999,
+          "known_projected_points": 122.39999999999999,
+          "manager_name": "Porter1511",
+          "matchup_id": 1,
+          "opponent_roster_id": 2,
+          "owner_id": "1118723972591501312",
+          "projection_complete": true,
+          "roster_id": 9,
+          "rostered_players": [
+            {
+              "injury_status": null,
+              "player_id": "10229",
+              "player_name": "Rashee Rice",
+              "position": "WR",
+              "projected_points": 13.73,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "KC"
+            },
+            {
+              "injury_status": null,
+              "player_id": "10236",
+              "player_name": "Dalton Kincaid",
+              "position": "TE",
+              "projected_points": 9.61,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "BUF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11576",
+              "player_name": "Braelon Allen",
+              "position": "RB",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "NYJ"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11624",
+              "player_name": "Xavier Worthy",
+              "position": "WR",
+              "projected_points": 5.67,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "KC"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11792",
+              "player_name": "Will Reichard",
+              "position": "K",
+              "projected_points": 9.6,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "MIN"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "12481",
+              "player_name": "Cam Skattebo",
+              "position": "RB",
+              "projected_points": 9.27,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "NYG"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "5846",
+              "player_name": "DK Metcalf",
+              "position": "WR",
+              "projected_points": 8.35,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "PIT"
+            },
+            {
+              "injury_status": null,
+              "player_id": "6770",
+              "player_name": "Joe Burrow",
+              "position": "QB",
+              "projected_points": 20.72,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CIN"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "8110",
+              "player_name": "Jake Ferguson",
+              "position": "TE",
+              "projected_points": 7.68,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8155",
+              "player_name": "Breece Hall",
+              "position": "RB",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "NYJ"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8408",
+              "player_name": "Jordan Mason",
+              "position": "RB",
+              "projected_points": 11.23,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "MIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9224",
+              "player_name": "Chase Brown",
+              "position": "RB",
+              "projected_points": 11.79,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9488",
+              "player_name": "Jaxon Smith-Njigba",
+              "position": "WR",
+              "projected_points": 27.54,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "SEA"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "9756",
+              "player_name": "Jordan Addison",
+              "position": "WR",
+              "projected_points": 8.47,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "MIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "MIN",
+              "player_name": "Minnesota Vikings",
+              "position": "DEF",
+              "projected_points": 8.91,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "MIN"
+            }
+          ],
+          "special_projection_notes": [],
+          "starters": [
+            {
+              "injury_status": null,
+              "player_id": "6770",
+              "player_name": "Joe Burrow",
+              "position": "QB",
+              "projected_points": 20.72,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 1,
+              "team": "CIN"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "12481",
+              "player_name": "Cam Skattebo",
+              "position": "RB",
+              "projected_points": 9.27,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 2,
+              "team": "NYG"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9224",
+              "player_name": "Chase Brown",
+              "position": "RB",
+              "projected_points": 11.79,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 3,
+              "team": "CIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9488",
+              "player_name": "Jaxon Smith-Njigba",
+              "position": "WR",
+              "projected_points": 27.54,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 4,
+              "team": "SEA"
+            },
+            {
+              "injury_status": null,
+              "player_id": "10229",
+              "player_name": "Rashee Rice",
+              "position": "WR",
+              "projected_points": 13.73,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 5,
+              "team": "KC"
+            },
+            {
+              "injury_status": null,
+              "player_id": "10236",
+              "player_name": "Dalton Kincaid",
+              "position": "TE",
+              "projected_points": 9.61,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 6,
+              "team": "BUF"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8408",
+              "player_name": "Jordan Mason",
+              "position": "RB",
+              "projected_points": 11.23,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 7,
+              "team": "MIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "11792",
+              "player_name": "Will Reichard",
+              "position": "K",
+              "projected_points": 9.6,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 8,
+              "team": "MIN"
+            },
+            {
+              "injury_status": null,
+              "player_id": "MIN",
+              "player_name": "Minnesota Vikings",
+              "position": "DEF",
+              "projected_points": 8.91,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 9,
+              "team": "MIN"
+            }
+          ],
+          "starters_raw": [
+            "6770",
+            "12481",
+            "9224",
+            "9488",
+            "10229",
+            "10236",
+            "8408",
+            "11792",
+            "MIN"
+          ],
+          "warnings": []
+        },
+        {
+          "baseline_projection": 96.31,
+          "known_projected_points": 96.31,
+          "manager_name": "JBThink",
+          "matchup_id": 2,
+          "opponent_roster_id": 1,
+          "owner_id": "1403093575641628672",
+          "projection_complete": true,
+          "roster_id": 10,
+          "rostered_players": [
+            {
+              "injury_status": "Out",
+              "player_id": "11564",
+              "player_name": "Drake Maye",
+              "position": "QB",
+              "projected_points": 0.0,
+              "projection_reason": "Sleeper reports injury_status='Out' and provides no pts_ppr value.",
+              "projection_source": "sleeper_out_zero",
+              "team": "NE"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12514",
+              "player_name": "Emeka Egbuka",
+              "position": "WR",
+              "projected_points": 9.99,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "TB"
+            },
+            {
+              "injury_status": "Out",
+              "player_id": "12517",
+              "player_name": "Colston Loveland",
+              "position": "TE",
+              "projected_points": 0.0,
+              "projection_reason": "Sleeper reports injury_status='Out' and provides no pts_ppr value.",
+              "projection_source": "sleeper_out_zero",
+              "team": "CHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13286",
+              "player_name": "Jadarian Price",
+              "position": "RB",
+              "projected_points": 8.77,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "SEA"
+            },
+            {
+              "injury_status": null,
+              "player_id": "2449",
+              "player_name": "Stefon Diggs",
+              "position": "WR",
+              "projected_points": 13.68,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "WAS"
+            },
+            {
+              "injury_status": null,
+              "player_id": "2747",
+              "player_name": "Jason Myers",
+              "position": "K",
+              "projected_points": 8.12,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "SEA"
+            },
+            {
+              "injury_status": null,
+              "player_id": "3271",
+              "player_name": "Tyler Higbee",
+              "position": "TE",
+              "projected_points": 7.26,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "LAR"
+            },
+            {
+              "injury_status": null,
+              "player_id": "4035",
+              "player_name": "Alvin Kamara",
+              "position": "RB",
+              "projected_points": 3.97,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "NO"
+            },
+            {
+              "injury_status": "Questionable",
+              "player_id": "4866",
+              "player_name": "Saquon Barkley",
+              "position": "RB",
+              "projected_points": 10.57,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "PHI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "4943",
+              "player_name": "Sam Darnold",
+              "position": "QB",
+              "projected_points": 20.23,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "SEA"
+            },
+            {
+              "injury_status": null,
+              "player_id": "5012",
+              "player_name": "Mark Andrews",
+              "position": "TE",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "BAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8132",
+              "player_name": "Tyler Allgeier",
+              "position": "RB",
+              "projected_points": 13.61,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "ARI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8137",
+              "player_name": "George Pickens",
+              "position": "WR",
+              "projected_points": 13.64,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "DAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "9228",
+              "player_name": "Bryce Young",
+              "position": "QB",
+              "projected_points": 14.53,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "CAR"
+            },
+            {
+              "injury_status": "IR",
+              "player_id": "9493",
+              "player_name": "Puka Nacua",
+              "position": "WR",
+              "projected_points": 0.0,
+              "projection_reason": "Projection record exists but has no pts_ppr; missing projections are treated as 0.0.",
+              "projection_source": "missing_projected_points_zero",
+              "team": "LAR"
+            },
+            {
+              "injury_status": null,
+              "player_id": "PHI",
+              "player_name": "Philadelphia Eagles",
+              "position": "DEF",
+              "projected_points": 8.27,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "team": "PHI"
+            }
+          ],
+          "special_projection_notes": [
+            {
+              "player_id": null,
+              "player_name": "EMPTY SLOT",
+              "projected_points": 0.0,
+              "projection_reason": "Starting lineup slot is empty and contributes 0.0 points.",
+              "projection_source": "empty_slot",
+              "slot": 6
+            }
+          ],
+          "starters": [
+            {
+              "injury_status": null,
+              "player_id": "4943",
+              "player_name": "Sam Darnold",
+              "position": "QB",
+              "projected_points": 20.23,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 1,
+              "team": "SEA"
+            },
+            {
+              "injury_status": null,
+              "player_id": "13286",
+              "player_name": "Jadarian Price",
+              "position": "RB",
+              "projected_points": 8.77,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 2,
+              "team": "SEA"
+            },
+            {
+              "injury_status": null,
+              "player_id": "8132",
+              "player_name": "Tyler Allgeier",
+              "position": "RB",
+              "projected_points": 13.61,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 3,
+              "team": "ARI"
+            },
+            {
+              "injury_status": null,
+              "player_id": "2449",
+              "player_name": "Stefon Diggs",
+              "position": "WR",
+              "projected_points": 13.68,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 4,
+              "team": "WAS"
+            },
+            {
+              "injury_status": null,
+              "player_id": "12514",
+              "player_name": "Emeka Egbuka",
+              "position": "WR",
+              "projected_points": 9.99,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 5,
+              "team": "TB"
+            },
+            {
+              "injury_status": null,
+              "player_id": null,
+              "player_name": "EMPTY SLOT",
+              "position": null,
+              "projected_points": 0.0,
+              "projection_reason": "Starting lineup slot is empty and contributes 0.0 points.",
+              "projection_source": "empty_slot",
+              "slot": 6,
+              "team": null
+            },
+            {
+              "injury_status": null,
+              "player_id": "8137",
+              "player_name": "George Pickens",
+              "position": "WR",
+              "projected_points": 13.64,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 7,
+              "team": "DAL"
+            },
+            {
+              "injury_status": null,
+              "player_id": "2747",
+              "player_name": "Jason Myers",
+              "position": "K",
+              "projected_points": 8.12,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 8,
+              "team": "SEA"
+            },
+            {
+              "injury_status": null,
+              "player_id": "PHI",
+              "player_name": "Philadelphia Eagles",
+              "position": "DEF",
+              "projected_points": 8.27,
+              "projection_reason": null,
+              "projection_source": "sleeper_pts_ppr",
+              "slot": 9,
+              "team": "PHI"
+            }
+          ],
+          "starters_raw": [
+            "4943",
+            "13286",
+            "8132",
+            "2449",
+            "12514",
+            "0",
+            "8137",
+            "2747",
+            "PHI"
+          ],
+          "warnings": [
+            "Roster 10 starter slot 6 is empty."
+          ]
+        }
+      ],
+      "tier": 1,
+      "warnings": [
+        "Roster 10 starter slot 6 is empty."
+      ]
+    }
+  },
+  "reconstructed": true,
+  "reconstruction_sources": {
+    "doats": [
+      "baseline"
+    ],
+    "goats": [
+      "baseline"
+    ]
+  },
+  "reconstruction_warning": "Derived from out-of-window live captures, not historical checkpoint truth.",
+  "schema_version": 1,
+  "season": "2026",
+  "semantics": {
+    "baseline_projection": "starter projection total stored at the baseline",
+    "effective_final_points": "commissioner custom_points when present, otherwise Sleeper final points",
+    "effective_live_points": "commissioner custom_points when present, otherwise Sleeper points",
+    "game_state": "scheduled means not started; final means complete; in_progress or unknown makes remaining projection unresolved",
+    "missing_values": "null means unresolved or unavailable; never assume zero",
+    "players_points": "Sleeper matchup-level per-player final fantasy points using the league scoring settings; used as an exact-score fallback when bulk player statistics omit a player",
+    "projected_final_estimate": "current actual fantasy-team points plus remaining_projected_points",
+    "projection_scoring": "current MVP uses stored Sleeper pts_ppr rather than exact custom league scoring",
+    "remaining_projected_points": "fresh projections only for starters whose NFL games have not started",
+    "sunday_current_starter_projection": "fresh current-starter projection total; not a remaining-game or final-score forecast"
+  },
+  "source_of_truth": "immutable snapshot files listed in derived_from",
+  "stage": "baseline",
+  "week": 13
+}
