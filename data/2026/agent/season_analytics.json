@@ -1,7 +1,7 @@
 {
   "season_analytics_format_version": 1,
   "season": "2026",
-  "through_week": 12,
+  "through_week": 13,
   "leagues": [
     {
       "league_key": "goats",
@@ -12,115 +12,115 @@
           "roster_id": 7,
           "manager_name": "BF14",
           "wins": 10,
-          "losses": 2,
+          "losses": 3,
           "ties": 0,
-          "points_for": 1748.36,
-          "points_against": 1547.7,
-          "all_play_percentage": 0.76851852,
-          "expected_wins": 9.22222224,
-          "luck_wins": 0.77777776
+          "points_for": 1860.48,
+          "points_against": 1699.32,
+          "all_play_percentage": 0.75213675,
+          "expected_wins": 9.7777778,
+          "luck_wins": 0.2222222
         },
         {
           "analytical_rank": 2,
           "roster_id": 6,
           "manager_name": "rachelknowssports",
-          "wins": 8,
+          "wins": 9,
           "losses": 4,
           "ties": 0,
-          "points_for": 1690.48,
-          "points_against": 1437.38,
-          "all_play_percentage": 0.71296296,
-          "expected_wins": 8.55555556,
-          "luck_wins": -0.55555556
+          "points_for": 1812.76,
+          "points_against": 1531.48,
+          "all_play_percentage": 0.71794872,
+          "expected_wins": 9.33333334,
+          "luck_wins": -0.33333334
         },
         {
           "analytical_rank": 3,
           "roster_id": 5,
           "manager_name": "shawnthegoat33",
           "wins": 8,
-          "losses": 4,
+          "losses": 5,
           "ties": 0,
-          "points_for": 1601.68,
-          "points_against": 1392.08,
-          "all_play_percentage": 0.63888889,
-          "expected_wins": 7.66666668,
-          "luck_wins": 0.33333332
+          "points_for": 1695.78,
+          "points_against": 1514.36,
+          "all_play_percentage": 0.60683761,
+          "expected_wins": 7.8888889,
+          "luck_wins": 0.1111111
         },
         {
           "analytical_rank": 4,
           "roster_id": 1,
           "manager_name": "timmassie",
-          "wins": 7,
+          "wins": 8,
           "losses": 5,
           "ties": 0,
-          "points_for": 1509.98,
-          "points_against": 1527.28,
-          "all_play_percentage": 0.53703704,
-          "expected_wins": 6.44444446,
-          "luck_wins": 0.55555554
+          "points_for": 1617.4,
+          "points_against": 1626.36,
+          "all_play_percentage": 0.52991453,
+          "expected_wins": 6.8888889,
+          "luck_wins": 1.1111111
         },
         {
           "analytical_rank": 5,
           "roster_id": 4,
           "manager_name": "jevinjensen",
-          "wins": 5,
+          "wins": 6,
           "losses": 7,
           "ties": 0,
-          "points_for": 1496.98,
-          "points_against": 1537.14,
-          "all_play_percentage": 0.43518519,
-          "expected_wins": 5.22222221,
+          "points_for": 1648.6,
+          "points_against": 1649.26,
+          "all_play_percentage": 0.47863248,
+          "expected_wins": 6.22222221,
           "luck_wins": -0.22222221
         },
         {
           "analytical_rank": 6,
-          "roster_id": 9,
-          "manager_name": "Porter1511",
-          "wins": 5,
+          "roster_id": 8,
+          "manager_name": "Hendrick82",
+          "wins": 6,
           "losses": 7,
           "ties": 0,
-          "points_for": 1447.22,
-          "points_against": 1412.54,
-          "all_play_percentage": 0.42592593,
-          "expected_wins": 5.1111111,
-          "luck_wins": -0.1111111
+          "points_for": 1507.6,
+          "points_against": 1500.28,
+          "all_play_percentage": 0.4017094,
+          "expected_wins": 5.22222223,
+          "luck_wins": 0.77777777
         },
         {
           "analytical_rank": 7,
-          "roster_id": 8,
-          "manager_name": "Hendrick82",
+          "roster_id": 2,
+          "manager_name": "DrewWright17",
           "wins": 5,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
-          "points_for": 1383.88,
-          "points_against": 1418.52,
-          "all_play_percentage": 0.36111111,
-          "expected_wins": 4.33333334,
-          "luck_wins": 0.66666666
+          "points_for": 1544.52,
+          "points_against": 1713.58,
+          "all_play_percentage": 0.4957265,
+          "expected_wins": 6.44444445,
+          "luck_wins": -1.44444445
         },
         {
           "analytical_rank": 8,
-          "roster_id": 2,
-          "manager_name": "DrewWright17",
-          "wins": 4,
+          "roster_id": 9,
+          "manager_name": "Porter1511",
+          "wins": 5,
           "losses": 8,
           "ties": 0,
-          "points_for": 1426.32,
-          "points_against": 1621.84,
-          "all_play_percentage": 0.48148148,
-          "expected_wins": 5.77777778,
-          "luck_wins": -1.77777778
+          "points_for": 1538.96,
+          "points_against": 1530.74,
+          "all_play_percentage": 0.4017094,
+          "expected_wins": 5.22222221,
+          "luck_wins": -0.22222221
         },
         {
           "analytical_rank": 9,
           "roster_id": 3,
           "manager_name": "pdearani",
           "wins": 4,
-          "losses": 8,
+          "losses": 9,
           "ties": 0,
-          "points_for": 1392.02,
-          "points_against": 1472.58,
-          "all_play_percentage": 0.37962963,
+          "points_for": 1473.78,
+          "points_against": 1596.3,
+          "all_play_percentage": 0.35042735,
           "expected_wins": 4.55555554,
           "luck_wins": -0.55555554
         },
@@ -129,13 +129,13 @@
           "roster_id": 10,
           "manager_name": "JBThink",
           "wins": 4,
-          "losses": 8,
+          "losses": 9,
           "ties": 0,
-          "points_for": 1240.4,
-          "points_against": 1570.26,
-          "all_play_percentage": 0.25925926,
-          "expected_wins": 3.11111109,
-          "luck_wins": 0.88888891
+          "points_for": 1339.48,
+          "points_against": 1677.68,
+          "all_play_percentage": 0.26495726,
+          "expected_wins": 3.44444442,
+          "luck_wins": 0.55555558
         }
       ],
       "power_rankings": [
@@ -145,7 +145,7 @@
           "rank_change": null,
           "roster_id": 7,
           "manager_name": "BF14",
-          "composite_score": 97.22222222
+          "composite_score": 98.88888889
         },
         {
           "current_rank": 2,
@@ -153,7 +153,7 @@
           "rank_change": null,
           "roster_id": 6,
           "manager_name": "rachelknowssports",
-          "composite_score": 88.33333333
+          "composite_score": 81.11111111
         },
         {
           "current_rank": 3,
@@ -161,47 +161,47 @@
           "rank_change": null,
           "roster_id": 5,
           "manager_name": "shawnthegoat33",
-          "composite_score": 69.44444444
+          "composite_score": 67.77777778
         },
         {
           "current_rank": 4,
           "previous_rank": null,
           "rank_change": null,
-          "roster_id": 1,
-          "manager_name": "timmassie",
-          "composite_score": 57.77777778
+          "roster_id": 4,
+          "manager_name": "jevinjensen",
+          "composite_score": 62.77777778
         },
         {
           "current_rank": 5,
           "previous_rank": null,
           "rank_change": null,
-          "roster_id": 4,
-          "manager_name": "jevinjensen",
-          "composite_score": 56.11111111
+          "roster_id": 1,
+          "manager_name": "timmassie",
+          "composite_score": 53.33333333
         },
         {
           "current_rank": 6,
           "previous_rank": null,
           "rank_change": null,
-          "roster_id": 9,
-          "manager_name": "Porter1511",
-          "composite_score": 46.66666667
+          "roster_id": 2,
+          "manager_name": "DrewWright17",
+          "composite_score": 42.22222222
         },
         {
           "current_rank": 7,
           "previous_rank": null,
           "rank_change": null,
-          "roster_id": 2,
-          "manager_name": "DrewWright17",
-          "composite_score": 38.88888889
+          "roster_id": 8,
+          "manager_name": "Hendrick82",
+          "composite_score": 41.38888889
         },
         {
           "current_rank": 8,
           "previous_rank": null,
           "rank_change": null,
-          "roster_id": 8,
-          "manager_name": "Hendrick82",
-          "composite_score": 25.55555555
+          "roster_id": 9,
+          "manager_name": "Porter1511",
+          "composite_score": 33.61111111
         },
         {
           "current_rank": 9,
@@ -209,7 +209,7 @@
           "rank_change": null,
           "roster_id": 3,
           "manager_name": "pdearani",
-          "composite_score": 18.88888889
+          "composite_score": 13.33333333
         },
         {
           "current_rank": 10,
@@ -217,7 +217,7 @@
           "rank_change": null,
           "roster_id": 10,
           "manager_name": "JBThink",
-          "composite_score": 1.11111111
+          "composite_score": 5.55555555
         }
       ],
       "simulation": {
@@ -227,34 +227,34 @@
           {
             "roster_id": 1,
             "manager_name": "timmassie",
-            "playoff_probability": 0.9995,
-            "relegation_probability": 0.0005,
+            "playoff_probability": 1.0,
+            "relegation_probability": 0.0,
             "promotion_probability": 0.0,
-            "expected_regular_season_wins": 10.18525
+            "expected_regular_season_wins": 10.4506
           },
           {
             "roster_id": 2,
             "manager_name": "DrewWright17",
-            "playoff_probability": 0.7224,
-            "relegation_probability": 0.2776,
+            "playoff_probability": 0.8956,
+            "relegation_probability": 0.1044,
             "promotion_probability": 0.0,
-            "expected_regular_season_wins": 6.8087
+            "expected_regular_season_wins": 7.3603
           },
           {
             "roster_id": 3,
             "manager_name": "pdearani",
-            "playoff_probability": 0.5248,
-            "relegation_probability": 0.4752,
+            "playoff_probability": 0.2735,
+            "relegation_probability": 0.7265,
             "promotion_probability": 0.0,
-            "expected_regular_season_wins": 6.42235
+            "expected_regular_season_wins": 5.80825
           },
           {
             "roster_id": 4,
             "manager_name": "jevinjensen",
-            "playoff_probability": 0.9371,
-            "relegation_probability": 0.0629,
+            "playoff_probability": 0.9932,
+            "relegation_probability": 0.0068,
             "promotion_probability": 0.0,
-            "expected_regular_season_wins": 7.80585
+            "expected_regular_season_wins": 8.6801
           },
           {
             "roster_id": 5,
@@ -262,7 +262,7 @@
             "playoff_probability": 1.0,
             "relegation_probability": 0.0,
             "promotion_probability": 0.0,
-            "expected_regular_season_wins": 11.4221
+            "expected_regular_season_wins": 10.91425
           },
           {
             "roster_id": 6,
@@ -270,7 +270,7 @@
             "playoff_probability": 1.0,
             "relegation_probability": 0.0,
             "promotion_probability": 0.0,
-            "expected_regular_season_wins": 12.25805
+            "expected_regular_season_wins": 12.6716
           },
           {
             "roster_id": 7,
@@ -278,31 +278,31 @@
             "playoff_probability": 1.0,
             "relegation_probability": 0.0,
             "promotion_probability": 0.0,
-            "expected_regular_season_wins": 14.39625
+            "expected_regular_season_wins": 13.669
           },
           {
             "roster_id": 8,
             "manager_name": "Hendrick82",
-            "playoff_probability": 0.8242,
-            "relegation_probability": 0.1758,
+            "playoff_probability": 0.9519,
+            "relegation_probability": 0.0481,
             "promotion_probability": 0.0,
-            "expected_regular_season_wins": 7.58635
+            "expected_regular_season_wins": 8.1897
           },
           {
             "roster_id": 9,
             "manager_name": "Porter1511",
-            "playoff_probability": 0.8825,
-            "relegation_probability": 0.1175,
+            "playoff_probability": 0.8294,
+            "relegation_probability": 0.1706,
             "promotion_probability": 0.0,
-            "expected_regular_season_wins": 7.6556
+            "expected_regular_season_wins": 7.0838
           },
           {
             "roster_id": 10,
             "manager_name": "JBThink",
-            "playoff_probability": 0.1095,
-            "relegation_probability": 0.8905,
+            "playoff_probability": 0.0564,
+            "relegation_probability": 0.9436,
             "promotion_probability": 0.0,
-            "expected_regular_season_wins": 5.4595
+            "expected_regular_season_wins": 5.1724
           }
         ]
       },
@@ -343,7 +343,7 @@
           "analytical_rank": 4,
           "in_relegation_zone": false,
           "in_promotion_position": false,
-          "relegation_probability": 0.0005,
+          "relegation_probability": 0.0,
           "promotion_probability": 0.0,
           "warning": null
         },
@@ -353,37 +353,37 @@
           "analytical_rank": 5,
           "in_relegation_zone": false,
           "in_promotion_position": false,
-          "relegation_probability": 0.0629,
-          "promotion_probability": 0.0,
-          "warning": null
-        },
-        {
-          "roster_id": 9,
-          "manager_name": "Porter1511",
-          "analytical_rank": 6,
-          "in_relegation_zone": false,
-          "in_promotion_position": false,
-          "relegation_probability": 0.1175,
+          "relegation_probability": 0.0068,
           "promotion_probability": 0.0,
           "warning": null
         },
         {
           "roster_id": 8,
           "manager_name": "Hendrick82",
-          "analytical_rank": 7,
+          "analytical_rank": 6,
           "in_relegation_zone": false,
           "in_promotion_position": false,
-          "relegation_probability": 0.1758,
+          "relegation_probability": 0.0481,
           "promotion_probability": 0.0,
           "warning": null
         },
         {
           "roster_id": 2,
           "manager_name": "DrewWright17",
+          "analytical_rank": 7,
+          "in_relegation_zone": false,
+          "in_promotion_position": false,
+          "relegation_probability": 0.1044,
+          "promotion_probability": 0.0,
+          "warning": null
+        },
+        {
+          "roster_id": 9,
+          "manager_name": "Porter1511",
           "analytical_rank": 8,
           "in_relegation_zone": false,
           "in_promotion_position": false,
-          "relegation_probability": 0.2776,
+          "relegation_probability": 0.1706,
           "promotion_probability": 0.0,
           "warning": null
         },
@@ -393,7 +393,7 @@
           "analytical_rank": 9,
           "in_relegation_zone": true,
           "in_promotion_position": false,
-          "relegation_probability": 0.4752,
+          "relegation_probability": 0.7265,
           "promotion_probability": 0.0,
           "warning": "pdearani is currently 9 of 10 and sits in the relegation zone."
         },
@@ -403,7 +403,7 @@
           "analytical_rank": 10,
           "in_relegation_zone": true,
           "in_promotion_position": false,
-          "relegation_probability": 0.8905,
+          "relegation_probability": 0.9436,
           "promotion_probability": 0.0,
           "warning": "JBThink is currently 10 of 10 and sits in the relegation zone."
         }
@@ -419,104 +419,104 @@
           "roster_id": 5,
           "manager_name": "NeilCarlson",
           "wins": 10,
-          "losses": 2,
+          "losses": 3,
           "ties": 0,
-          "points_for": 1616.3,
-          "points_against": 1350.92,
-          "all_play_percentage": 0.64285714,
-          "expected_wins": 7.71428574,
-          "luck_wins": 2.28571426
+          "points_for": 1702.72,
+          "points_against": 1467.6,
+          "all_play_percentage": 0.6043956,
+          "expected_wins": 7.85714288,
+          "luck_wins": 2.14285712
         },
         {
           "analytical_rank": 2,
           "roster_id": 6,
           "manager_name": "tlt292001",
           "wins": 9,
-          "losses": 3,
+          "losses": 4,
           "ties": 0,
-          "points_for": 1690.98,
-          "points_against": 1320.74,
-          "all_play_percentage": 0.6547619,
-          "expected_wins": 7.85714285,
-          "luck_wins": 1.14285715
+          "points_for": 1794.74,
+          "points_against": 1455.44,
+          "all_play_percentage": 0.63736264,
+          "expected_wins": 8.28571428,
+          "luck_wins": 0.71428572
         },
         {
           "analytical_rank": 3,
-          "roster_id": 1,
-          "manager_name": "Nafedog1",
-          "wins": 7,
+          "roster_id": 2,
+          "manager_name": "Bitcoin89",
+          "wins": 8,
           "losses": 5,
           "ties": 0,
-          "points_for": 1590.72,
-          "points_against": 1579.94,
-          "all_play_percentage": 0.57142857,
-          "expected_wins": 6.85714285,
-          "luck_wins": 0.14285715
+          "points_for": 1726.1,
+          "points_against": 1621.02,
+          "all_play_percentage": 0.62637363,
+          "expected_wins": 8.14285713,
+          "luck_wins": -0.14285713
         },
         {
           "analytical_rank": 4,
-          "roster_id": 2,
-          "manager_name": "Bitcoin89",
-          "wins": 7,
+          "roster_id": 1,
+          "manager_name": "Nafedog1",
+          "wins": 8,
           "losses": 5,
           "ties": 0,
-          "points_for": 1573.78,
-          "points_against": 1518.46,
-          "all_play_percentage": 0.5952381,
-          "expected_wins": 7.14285713,
-          "luck_wins": -0.14285713
+          "points_for": 1699.16,
+          "points_against": 1656.24,
+          "all_play_percentage": 0.57142857,
+          "expected_wins": 7.42857142,
+          "luck_wins": 0.57142858
         },
         {
           "analytical_rank": 5,
           "roster_id": 3,
           "manager_name": "DOATGOAT",
           "wins": 6,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "points_for": 1598.8,
-          "points_against": 1509.8,
-          "all_play_percentage": 0.60714286,
-          "expected_wins": 7.2857143,
-          "luck_wins": -1.2857143
+          "points_for": 1701.36,
+          "points_against": 1662.12,
+          "all_play_percentage": 0.58241758,
+          "expected_wins": 7.57142859,
+          "luck_wins": -1.57142859
         },
         {
           "analytical_rank": 6,
           "roster_id": 4,
           "manager_name": "DBMixer",
-          "wins": 4,
+          "wins": 5,
           "losses": 8,
           "ties": 0,
-          "points_for": 1388.24,
-          "points_against": 1529.44,
-          "all_play_percentage": 0.42857143,
-          "expected_wins": 5.14285714,
-          "luck_wins": -1.14285714
+          "points_for": 1504.92,
+          "points_against": 1615.86,
+          "all_play_percentage": 0.45054945,
+          "expected_wins": 5.85714285,
+          "luck_wins": -0.85714285
         },
         {
           "analytical_rank": 7,
-          "roster_id": 7,
-          "manager_name": "sofiacaballero",
+          "roster_id": 8,
+          "manager_name": "AGCallinAudible",
           "wins": 3,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
-          "points_for": 1263.38,
-          "points_against": 1592.8,
-          "all_play_percentage": 0.27380952,
-          "expected_wins": 3.28571428,
-          "luck_wins": -0.28571428
+          "points_for": 1367.96,
+          "points_against": 1657.12,
+          "all_play_percentage": 0.27472527,
+          "expected_wins": 3.57142857,
+          "luck_wins": -0.57142857
         },
         {
           "analytical_rank": 8,
-          "roster_id": 8,
-          "manager_name": "AGCallinAudible",
-          "wins": 2,
+          "roster_id": 7,
+          "manager_name": "sofiacaballero",
+          "wins": 3,
           "losses": 10,
           "ties": 0,
-          "points_for": 1233.26,
-          "points_against": 1553.36,
-          "all_play_percentage": 0.22619048,
-          "expected_wins": 2.71428571,
-          "luck_wins": -0.71428571
+          "points_for": 1339.68,
+          "points_against": 1701.24,
+          "all_play_percentage": 0.25274725,
+          "expected_wins": 3.28571428,
+          "luck_wins": -0.28571428
         }
       ],
       "power_rankings": [
@@ -526,39 +526,39 @@
           "rank_change": null,
           "roster_id": 6,
           "manager_name": "tlt292001",
-          "composite_score": 96.42857143
+          "composite_score": 92.14285714
         },
         {
           "current_rank": 2,
           "previous_rank": null,
           "rank_change": null,
-          "roster_id": 5,
-          "manager_name": "NeilCarlson",
-          "composite_score": 75.0
+          "roster_id": 2,
+          "manager_name": "Bitcoin89",
+          "composite_score": 85.0
         },
         {
           "current_rank": 3,
           "previous_rank": null,
           "rank_change": null,
-          "roster_id": 1,
-          "manager_name": "Nafedog1",
-          "composite_score": 64.28571429
+          "roster_id": 5,
+          "manager_name": "NeilCarlson",
+          "composite_score": 63.57142857
         },
         {
           "current_rank": 4,
           "previous_rank": null,
           "rank_change": null,
-          "roster_id": 3,
-          "manager_name": "DOATGOAT",
-          "composite_score": 60.71428571
+          "roster_id": 1,
+          "manager_name": "Nafedog1",
+          "composite_score": 57.14285714
         },
         {
           "current_rank": 5,
           "previous_rank": null,
           "rank_change": null,
-          "roster_id": 2,
-          "manager_name": "Bitcoin89",
-          "composite_score": 54.28571429
+          "roster_id": 3,
+          "manager_name": "DOATGOAT",
+          "composite_score": 55.71428571
         },
         {
           "current_rank": 6,
@@ -566,23 +566,23 @@
           "rank_change": null,
           "roster_id": 4,
           "manager_name": "DBMixer",
-          "composite_score": 22.14285714
+          "composite_score": 30.71428571
         },
         {
           "current_rank": 7,
           "previous_rank": null,
           "rank_change": null,
-          "roster_id": 7,
-          "manager_name": "sofiacaballero",
-          "composite_score": 13.57142857
+          "roster_id": 8,
+          "manager_name": "AGCallinAudible",
+          "composite_score": 15.71428572
         },
         {
           "current_rank": 8,
           "previous_rank": null,
           "rank_change": null,
-          "roster_id": 8,
-          "manager_name": "AGCallinAudible",
-          "composite_score": 13.57142857
+          "roster_id": 7,
+          "manager_name": "sofiacaballero",
+          "composite_score": 0.0
         }
       ],
       "simulation": {
@@ -592,26 +592,26 @@
           {
             "roster_id": 1,
             "manager_name": "Nafedog1",
-            "playoff_probability": 0.0714,
+            "playoff_probability": 0.1615,
             "relegation_probability": 0.0,
-            "promotion_probability": 0.0714,
-            "expected_regular_season_wins": 10.4171
+            "promotion_probability": 0.1615,
+            "expected_regular_season_wins": 10.6372
           },
           {
             "roster_id": 2,
             "manager_name": "Bitcoin89",
-            "playoff_probability": 0.0425,
+            "playoff_probability": 0.254,
             "relegation_probability": 0.0,
-            "promotion_probability": 0.0425,
-            "expected_regular_season_wins": 10.2454
+            "promotion_probability": 0.254,
+            "expected_regular_season_wins": 10.9675
           },
           {
             "roster_id": 3,
             "manager_name": "DOATGOAT",
-            "playoff_probability": 0.022,
+            "playoff_probability": 0.0071,
             "relegation_probability": 0.0,
-            "promotion_probability": 0.022,
-            "expected_regular_season_wins": 9.88065
+            "promotion_probability": 0.0071,
+            "expected_regular_season_wins": 9.2652
           },
           {
             "roster_id": 4,
@@ -619,23 +619,23 @@
             "playoff_probability": 0.0,
             "relegation_probability": 0.0,
             "promotion_probability": 0.0,
-            "expected_regular_season_wins": 6.37255
+            "expected_regular_season_wins": 7.132
           },
           {
             "roster_id": 5,
             "manager_name": "NeilCarlson",
-            "playoff_probability": 0.8984,
+            "playoff_probability": 0.7309,
             "relegation_probability": 0.0,
-            "promotion_probability": 0.8984,
-            "expected_regular_season_wins": 13.50405
+            "promotion_probability": 0.7309,
+            "expected_regular_season_wins": 12.65555
           },
           {
             "roster_id": 6,
             "manager_name": "tlt292001",
-            "playoff_probability": 0.9657,
+            "playoff_probability": 0.8465,
             "relegation_probability": 0.0,
-            "promotion_probability": 0.9657,
-            "expected_regular_season_wins": 13.46635
+            "promotion_probability": 0.8465,
+            "expected_regular_season_wins": 12.39265
           },
           {
             "roster_id": 7,
@@ -643,7 +643,7 @@
             "playoff_probability": 0.0,
             "relegation_probability": 0.0,
             "promotion_probability": 0.0,
-            "expected_regular_season_wins": 4.6575
+            "expected_regular_season_wins": 4.40415
           },
           {
             "roster_id": 8,
@@ -651,7 +651,7 @@
             "playoff_probability": 0.0,
             "relegation_probability": 0.0,
             "promotion_probability": 0.0,
-            "expected_regular_season_wins": 3.4564
+            "expected_regular_season_wins": 4.54575
           }
         ]
       },
@@ -663,7 +663,7 @@
           "in_relegation_zone": false,
           "in_promotion_position": true,
           "relegation_probability": 0.0,
-          "promotion_probability": 0.8984,
+          "promotion_probability": 0.7309,
           "warning": null
         },
         {
@@ -673,27 +673,27 @@
           "in_relegation_zone": false,
           "in_promotion_position": true,
           "relegation_probability": 0.0,
-          "promotion_probability": 0.9657,
-          "warning": null
-        },
-        {
-          "roster_id": 1,
-          "manager_name": "Nafedog1",
-          "analytical_rank": 3,
-          "in_relegation_zone": false,
-          "in_promotion_position": false,
-          "relegation_probability": 0.0,
-          "promotion_probability": 0.0714,
+          "promotion_probability": 0.8465,
           "warning": null
         },
         {
           "roster_id": 2,
           "manager_name": "Bitcoin89",
+          "analytical_rank": 3,
+          "in_relegation_zone": false,
+          "in_promotion_position": false,
+          "relegation_probability": 0.0,
+          "promotion_probability": 0.254,
+          "warning": null
+        },
+        {
+          "roster_id": 1,
+          "manager_name": "Nafedog1",
           "analytical_rank": 4,
           "in_relegation_zone": false,
           "in_promotion_position": false,
           "relegation_probability": 0.0,
-          "promotion_probability": 0.0425,
+          "promotion_probability": 0.1615,
           "warning": null
         },
         {
@@ -703,7 +703,7 @@
           "in_relegation_zone": false,
           "in_promotion_position": false,
           "relegation_probability": 0.0,
-          "promotion_probability": 0.022,
+          "promotion_probability": 0.0071,
           "warning": null
         },
         {
@@ -717,8 +717,8 @@
           "warning": null
         },
         {
-          "roster_id": 7,
-          "manager_name": "sofiacaballero",
+          "roster_id": 8,
+          "manager_name": "AGCallinAudible",
           "analytical_rank": 7,
           "in_relegation_zone": false,
           "in_promotion_position": false,
@@ -727,8 +727,8 @@
           "warning": null
         },
         {
-          "roster_id": 8,
-          "manager_name": "AGCallinAudible",
+          "roster_id": 7,
+          "manager_name": "sofiacaballero",
           "analytical_rank": 8,
           "in_relegation_zone": false,
           "in_promotion_position": false,
@@ -741,7 +741,7 @@
     }
   ],
   "luck": {
-    "through_week": 12,
+    "through_week": 13,
     "weeks": [
       {
         "week": 1,
@@ -4258,17 +4258,323 @@
             "note": "Won while scoring 15 of 18 across both leagues (all-play 2-7)."
           }
         ]
+      },
+      {
+        "week": 13,
+        "teams": [
+          {
+            "league_key": "doats",
+            "roster_id": 1,
+            "manager_name": "Nafedog1",
+            "points_for": 108.44,
+            "points_against": 76.3,
+            "opponent_manager_name": "sofiacaballero",
+            "result": "win",
+            "expected_wins": 0.57142857,
+            "luck_wins": 0.42857143,
+            "league_score_rank": 4,
+            "cross_league_score_rank": 9,
+            "cross_league_team_count": 18,
+            "classification": "neutral",
+            "note": "Scored 9 of 18 across both leagues (all-play 4-3); the result matched the performance."
+          },
+          {
+            "league_key": "doats",
+            "roster_id": 2,
+            "manager_name": "Bitcoin89",
+            "points_for": 152.32,
+            "points_against": 102.56,
+            "opponent_manager_name": "DOATGOAT",
+            "result": "win",
+            "expected_wins": 1.0,
+            "luck_wins": 0.0,
+            "league_score_rank": 1,
+            "cross_league_score_rank": 1,
+            "cross_league_team_count": 18,
+            "classification": "neutral",
+            "note": "Scored 1 of 18 across both leagues (all-play 7-0); the result matched the performance."
+          },
+          {
+            "league_key": "doats",
+            "roster_id": 3,
+            "manager_name": "DOATGOAT",
+            "points_for": 102.56,
+            "points_against": 152.32,
+            "opponent_manager_name": "Bitcoin89",
+            "result": "loss",
+            "expected_wins": 0.28571429,
+            "luck_wins": -0.28571429,
+            "league_score_rank": 6,
+            "cross_league_score_rank": 12,
+            "cross_league_team_count": 18,
+            "classification": "neutral",
+            "note": "Scored 12 of 18 across both leagues (all-play 2-5); the result matched the performance."
+          },
+          {
+            "league_key": "doats",
+            "roster_id": 4,
+            "manager_name": "DBMixer",
+            "points_for": 116.68,
+            "points_against": 86.42,
+            "opponent_manager_name": "NeilCarlson",
+            "result": "win",
+            "expected_wins": 0.71428571,
+            "luck_wins": 0.28571429,
+            "league_score_rank": 3,
+            "cross_league_score_rank": 7,
+            "cross_league_team_count": 18,
+            "classification": "neutral",
+            "note": "Scored 7 of 18 across both leagues (all-play 5-2); the result matched the performance."
+          },
+          {
+            "league_key": "doats",
+            "roster_id": 5,
+            "manager_name": "NeilCarlson",
+            "points_for": 86.42,
+            "points_against": 116.68,
+            "opponent_manager_name": "DBMixer",
+            "result": "loss",
+            "expected_wins": 0.14285714,
+            "luck_wins": -0.14285714,
+            "league_score_rank": 7,
+            "cross_league_score_rank": 16,
+            "cross_league_team_count": 18,
+            "classification": "neutral",
+            "note": "Scored 16 of 18 across both leagues (all-play 1-6); the result matched the performance."
+          },
+          {
+            "league_key": "doats",
+            "roster_id": 6,
+            "manager_name": "tlt292001",
+            "points_for": 103.76,
+            "points_against": 134.7,
+            "opponent_manager_name": "AGCallinAudible",
+            "result": "loss",
+            "expected_wins": 0.42857143,
+            "luck_wins": -0.42857143,
+            "league_score_rank": 5,
+            "cross_league_score_rank": 11,
+            "cross_league_team_count": 18,
+            "classification": "neutral",
+            "note": "Scored 11 of 18 across both leagues (all-play 3-4); the result matched the performance."
+          },
+          {
+            "league_key": "doats",
+            "roster_id": 7,
+            "manager_name": "sofiacaballero",
+            "points_for": 76.3,
+            "points_against": 108.44,
+            "opponent_manager_name": "Nafedog1",
+            "result": "loss",
+            "expected_wins": 0.0,
+            "luck_wins": 0.0,
+            "league_score_rank": 8,
+            "cross_league_score_rank": 18,
+            "cross_league_team_count": 18,
+            "classification": "neutral",
+            "note": "Scored 18 of 18 across both leagues (all-play 0-7); the result matched the performance."
+          },
+          {
+            "league_key": "doats",
+            "roster_id": 8,
+            "manager_name": "AGCallinAudible",
+            "points_for": 134.7,
+            "points_against": 103.76,
+            "opponent_manager_name": "tlt292001",
+            "result": "win",
+            "expected_wins": 0.85714286,
+            "luck_wins": 0.14285714,
+            "league_score_rank": 2,
+            "cross_league_score_rank": 3,
+            "cross_league_team_count": 18,
+            "classification": "neutral",
+            "note": "Scored 3 of 18 across both leagues (all-play 6-1); the result matched the performance."
+          },
+          {
+            "league_key": "goats",
+            "roster_id": 1,
+            "manager_name": "timmassie",
+            "points_for": 107.42,
+            "points_against": 99.08,
+            "opponent_manager_name": "JBThink",
+            "result": "win",
+            "expected_wins": 0.44444444,
+            "luck_wins": 0.55555556,
+            "league_score_rank": 6,
+            "cross_league_score_rank": 10,
+            "cross_league_team_count": 18,
+            "classification": "lucky",
+            "note": "Won while scoring 10 of 18 across both leagues (all-play 4-5)."
+          },
+          {
+            "league_key": "goats",
+            "roster_id": 10,
+            "manager_name": "JBThink",
+            "points_for": 99.08,
+            "points_against": 107.42,
+            "opponent_manager_name": "timmassie",
+            "result": "loss",
+            "expected_wins": 0.33333333,
+            "luck_wins": -0.33333333,
+            "league_score_rank": 7,
+            "cross_league_score_rank": 13,
+            "cross_league_team_count": 18,
+            "classification": "neutral",
+            "note": "Scored 13 of 18 across both leagues (all-play 3-6); the result matched the performance."
+          },
+          {
+            "league_key": "goats",
+            "roster_id": 2,
+            "manager_name": "DrewWright17",
+            "points_for": 118.2,
+            "points_against": 91.74,
+            "opponent_manager_name": "Porter1511",
+            "result": "win",
+            "expected_wins": 0.66666667,
+            "luck_wins": 0.33333333,
+            "league_score_rank": 4,
+            "cross_league_score_rank": 6,
+            "cross_league_team_count": 18,
+            "classification": "neutral",
+            "note": "Scored 6 of 18 across both leagues (all-play 6-3); the result matched the performance."
+          },
+          {
+            "league_key": "goats",
+            "roster_id": 3,
+            "manager_name": "pdearani",
+            "points_for": 81.76,
+            "points_against": 123.72,
+            "opponent_manager_name": "Hendrick82",
+            "result": "loss",
+            "expected_wins": 0.0,
+            "luck_wins": 0.0,
+            "league_score_rank": 10,
+            "cross_league_score_rank": 17,
+            "cross_league_team_count": 18,
+            "classification": "neutral",
+            "note": "Scored 17 of 18 across both leagues (all-play 0-9); the result matched the performance."
+          },
+          {
+            "league_key": "goats",
+            "roster_id": 4,
+            "manager_name": "jevinjensen",
+            "points_for": 151.62,
+            "points_against": 112.12,
+            "opponent_manager_name": "BF14",
+            "result": "win",
+            "expected_wins": 1.0,
+            "luck_wins": 0.0,
+            "league_score_rank": 1,
+            "cross_league_score_rank": 2,
+            "cross_league_team_count": 18,
+            "classification": "neutral",
+            "note": "Scored 2 of 18 across both leagues (all-play 9-0); the result matched the performance."
+          },
+          {
+            "league_key": "goats",
+            "roster_id": 5,
+            "manager_name": "shawnthegoat33",
+            "points_for": 94.1,
+            "points_against": 122.28,
+            "opponent_manager_name": "rachelknowssports",
+            "result": "loss",
+            "expected_wins": 0.22222222,
+            "luck_wins": -0.22222222,
+            "league_score_rank": 8,
+            "cross_league_score_rank": 14,
+            "cross_league_team_count": 18,
+            "classification": "neutral",
+            "note": "Scored 14 of 18 across both leagues (all-play 2-7); the result matched the performance."
+          },
+          {
+            "league_key": "goats",
+            "roster_id": 6,
+            "manager_name": "rachelknowssports",
+            "points_for": 122.28,
+            "points_against": 94.1,
+            "opponent_manager_name": "shawnthegoat33",
+            "result": "win",
+            "expected_wins": 0.77777778,
+            "luck_wins": 0.22222222,
+            "league_score_rank": 3,
+            "cross_league_score_rank": 5,
+            "cross_league_team_count": 18,
+            "classification": "neutral",
+            "note": "Scored 5 of 18 across both leagues (all-play 7-2); the result matched the performance."
+          },
+          {
+            "league_key": "goats",
+            "roster_id": 7,
+            "manager_name": "BF14",
+            "points_for": 112.12,
+            "points_against": 151.62,
+            "opponent_manager_name": "jevinjensen",
+            "result": "loss",
+            "expected_wins": 0.55555556,
+            "luck_wins": -0.55555556,
+            "league_score_rank": 5,
+            "cross_league_score_rank": 8,
+            "cross_league_team_count": 18,
+            "classification": "unlucky",
+            "note": "Lost despite scoring 8 of 18 across both leagues (all-play 5-4)."
+          },
+          {
+            "league_key": "goats",
+            "roster_id": 8,
+            "manager_name": "Hendrick82",
+            "points_for": 123.72,
+            "points_against": 81.76,
+            "opponent_manager_name": "pdearani",
+            "result": "win",
+            "expected_wins": 0.88888889,
+            "luck_wins": 0.11111111,
+            "league_score_rank": 2,
+            "cross_league_score_rank": 4,
+            "cross_league_team_count": 18,
+            "classification": "neutral",
+            "note": "Scored 4 of 18 across both leagues (all-play 8-1); the result matched the performance."
+          },
+          {
+            "league_key": "goats",
+            "roster_id": 9,
+            "manager_name": "Porter1511",
+            "points_for": 91.74,
+            "points_against": 118.2,
+            "opponent_manager_name": "DrewWright17",
+            "result": "loss",
+            "expected_wins": 0.11111111,
+            "luck_wins": -0.11111111,
+            "league_score_rank": 9,
+            "cross_league_score_rank": 15,
+            "cross_league_team_count": 18,
+            "classification": "neutral",
+            "note": "Scored 15 of 18 across both leagues (all-play 1-8); the result matched the performance."
+          }
+        ]
       }
     ],
     "season": [
       {
+        "league_key": "doats",
+        "roster_id": 3,
+        "manager_name": "DOATGOAT",
+        "games": 13,
+        "actual_win_equivalent": 6.0,
+        "expected_wins": 7.571428589999998,
+        "luck_wins": -1.5714285899999996,
+        "unlucky_weeks": 1,
+        "lucky_weeks": 1,
+        "best_cross_league_rank": 1,
+        "worst_cross_league_rank": 14
+      },
+      {
         "league_key": "goats",
         "roster_id": 2,
         "manager_name": "DrewWright17",
-        "games": 12,
-        "actual_win_equivalent": 4.0,
-        "expected_wins": 5.77777778,
-        "luck_wins": -1.77777778,
+        "games": 13,
+        "actual_win_equivalent": 5.0,
+        "expected_wins": 6.44444445,
+        "luck_wins": -1.4444444500000002,
         "unlucky_weeks": 2,
         "lucky_weeks": 0,
         "best_cross_league_rank": 4,
@@ -4276,25 +4582,12 @@
       },
       {
         "league_key": "doats",
-        "roster_id": 3,
-        "manager_name": "DOATGOAT",
-        "games": 12,
-        "actual_win_equivalent": 6.0,
-        "expected_wins": 7.285714299999999,
-        "luck_wins": -1.2857142999999995,
-        "unlucky_weeks": 1,
-        "lucky_weeks": 1,
-        "best_cross_league_rank": 1,
-        "worst_cross_league_rank": 14
-      },
-      {
-        "league_key": "doats",
         "roster_id": 4,
         "manager_name": "DBMixer",
-        "games": 12,
-        "actual_win_equivalent": 4.0,
-        "expected_wins": 5.142857139999999,
-        "luck_wins": -1.14285714,
+        "games": 13,
+        "actual_win_equivalent": 5.0,
+        "expected_wins": 5.857142849999999,
+        "luck_wins": -0.85714285,
         "unlucky_weeks": 1,
         "lucky_weeks": 0,
         "best_cross_league_rank": 3,
@@ -4304,33 +4597,20 @@
         "league_key": "doats",
         "roster_id": 8,
         "manager_name": "AGCallinAudible",
-        "games": 12,
-        "actual_win_equivalent": 2.0,
-        "expected_wins": 2.71428571,
-        "luck_wins": -0.71428571,
+        "games": 13,
+        "actual_win_equivalent": 3.0,
+        "expected_wins": 3.57142857,
+        "luck_wins": -0.5714285699999999,
         "unlucky_weeks": 1,
         "lucky_weeks": 1,
-        "best_cross_league_rank": 9,
+        "best_cross_league_rank": 3,
         "worst_cross_league_rank": 18
-      },
-      {
-        "league_key": "goats",
-        "roster_id": 6,
-        "manager_name": "rachelknowssports",
-        "games": 12,
-        "actual_win_equivalent": 8.0,
-        "expected_wins": 8.55555556,
-        "luck_wins": -0.55555556,
-        "unlucky_weeks": 2,
-        "lucky_weeks": 1,
-        "best_cross_league_rank": 1,
-        "worst_cross_league_rank": 13
       },
       {
         "league_key": "goats",
         "roster_id": 3,
         "manager_name": "pdearani",
-        "games": 12,
+        "games": 13,
         "actual_win_equivalent": 4.0,
         "expected_wins": 4.555555539999999,
         "luck_wins": -0.55555554,
@@ -4340,10 +4620,23 @@
         "worst_cross_league_rank": 18
       },
       {
+        "league_key": "goats",
+        "roster_id": 6,
+        "manager_name": "rachelknowssports",
+        "games": 13,
+        "actual_win_equivalent": 9.0,
+        "expected_wins": 9.33333334,
+        "luck_wins": -0.3333333399999999,
+        "unlucky_weeks": 2,
+        "lucky_weeks": 1,
+        "best_cross_league_rank": 1,
+        "worst_cross_league_rank": 13
+      },
+      {
         "league_key": "doats",
         "roster_id": 7,
         "manager_name": "sofiacaballero",
-        "games": 12,
+        "games": 13,
         "actual_win_equivalent": 3.0,
         "expected_wins": 3.28571428,
         "luck_wins": -0.28571427999999993,
@@ -4356,9 +4649,9 @@
         "league_key": "goats",
         "roster_id": 4,
         "manager_name": "jevinjensen",
-        "games": 12,
-        "actual_win_equivalent": 5.0,
-        "expected_wins": 5.22222221,
+        "games": 13,
+        "actual_win_equivalent": 6.0,
+        "expected_wins": 6.22222221,
         "luck_wins": -0.22222221000000011,
         "unlucky_weeks": 1,
         "lucky_weeks": 2,
@@ -4366,26 +4659,13 @@
         "worst_cross_league_rank": 18
       },
       {
-        "league_key": "doats",
-        "roster_id": 2,
-        "manager_name": "Bitcoin89",
-        "games": 12,
-        "actual_win_equivalent": 7.0,
-        "expected_wins": 7.142857129999999,
-        "luck_wins": -0.1428571299999999,
-        "unlucky_weeks": 3,
-        "lucky_weeks": 1,
-        "best_cross_league_rank": 3,
-        "worst_cross_league_rank": 15
-      },
-      {
         "league_key": "goats",
         "roster_id": 9,
         "manager_name": "Porter1511",
-        "games": 12,
+        "games": 13,
         "actual_win_equivalent": 5.0,
-        "expected_wins": 5.1111111,
-        "luck_wins": -0.1111110999999998,
+        "expected_wins": 5.22222221,
+        "luck_wins": -0.2222222099999998,
         "unlucky_weeks": 1,
         "lucky_weeks": 2,
         "best_cross_league_rank": 1,
@@ -4393,25 +4673,25 @@
       },
       {
         "league_key": "doats",
-        "roster_id": 1,
-        "manager_name": "Nafedog1",
-        "games": 12,
-        "actual_win_equivalent": 7.0,
-        "expected_wins": 6.857142850000001,
-        "luck_wins": 0.14285715000000004,
-        "unlucky_weeks": 1,
+        "roster_id": 2,
+        "manager_name": "Bitcoin89",
+        "games": 13,
+        "actual_win_equivalent": 8.0,
+        "expected_wins": 8.14285713,
+        "luck_wins": -0.1428571299999999,
+        "unlucky_weeks": 3,
         "lucky_weeks": 1,
         "best_cross_league_rank": 1,
-        "worst_cross_league_rank": 17
+        "worst_cross_league_rank": 15
       },
       {
         "league_key": "goats",
         "roster_id": 5,
         "manager_name": "shawnthegoat33",
-        "games": 12,
+        "games": 13,
         "actual_win_equivalent": 8.0,
-        "expected_wins": 7.666666680000001,
-        "luck_wins": 0.3333333200000001,
+        "expected_wins": 7.888888900000001,
+        "luck_wins": 0.1111111000000001,
         "unlucky_weeks": 2,
         "lucky_weeks": 1,
         "best_cross_league_rank": 1,
@@ -4419,39 +4699,13 @@
       },
       {
         "league_key": "goats",
-        "roster_id": 1,
-        "manager_name": "timmassie",
-        "games": 12,
-        "actual_win_equivalent": 7.0,
-        "expected_wins": 6.44444446,
-        "luck_wins": 0.55555554,
-        "unlucky_weeks": 2,
-        "lucky_weeks": 1,
-        "best_cross_league_rank": 1,
-        "worst_cross_league_rank": 18
-      },
-      {
-        "league_key": "goats",
-        "roster_id": 8,
-        "manager_name": "Hendrick82",
-        "games": 12,
-        "actual_win_equivalent": 5.0,
-        "expected_wins": 4.333333339999999,
-        "luck_wins": 0.6666666600000001,
-        "unlucky_weeks": 1,
-        "lucky_weeks": 1,
-        "best_cross_league_rank": 2,
-        "worst_cross_league_rank": 18
-      },
-      {
-        "league_key": "goats",
         "roster_id": 7,
         "manager_name": "BF14",
-        "games": 12,
+        "games": 13,
         "actual_win_equivalent": 10.0,
-        "expected_wins": 9.22222224,
-        "luck_wins": 0.77777776,
-        "unlucky_weeks": 1,
+        "expected_wins": 9.7777778,
+        "luck_wins": 0.22222220000000004,
+        "unlucky_weeks": 2,
         "lucky_weeks": 0,
         "best_cross_league_rank": 1,
         "worst_cross_league_rank": 13
@@ -4460,10 +4714,10 @@
         "league_key": "goats",
         "roster_id": 10,
         "manager_name": "JBThink",
-        "games": 12,
+        "games": 13,
         "actual_win_equivalent": 4.0,
-        "expected_wins": 3.1111110899999996,
-        "luck_wins": 0.8888889100000001,
+        "expected_wins": 3.4444444199999995,
+        "luck_wins": 0.5555555800000002,
         "unlucky_weeks": 1,
         "lucky_weeks": 4,
         "best_cross_league_rank": 6,
@@ -4471,29 +4725,68 @@
       },
       {
         "league_key": "doats",
+        "roster_id": 1,
+        "manager_name": "Nafedog1",
+        "games": 13,
+        "actual_win_equivalent": 8.0,
+        "expected_wins": 7.428571420000001,
+        "luck_wins": 0.5714285800000001,
+        "unlucky_weeks": 1,
+        "lucky_weeks": 1,
+        "best_cross_league_rank": 1,
+        "worst_cross_league_rank": 17
+      },
+      {
+        "league_key": "doats",
         "roster_id": 6,
         "manager_name": "tlt292001",
-        "games": 12,
+        "games": 13,
         "actual_win_equivalent": 9.0,
-        "expected_wins": 7.857142850000001,
-        "luck_wins": 1.14285715,
+        "expected_wins": 8.28571428,
+        "luck_wins": 0.71428572,
         "unlucky_weeks": 1,
         "lucky_weeks": 1,
         "best_cross_league_rank": 2,
         "worst_cross_league_rank": 13
       },
       {
+        "league_key": "goats",
+        "roster_id": 8,
+        "manager_name": "Hendrick82",
+        "games": 13,
+        "actual_win_equivalent": 6.0,
+        "expected_wins": 5.22222223,
+        "luck_wins": 0.77777777,
+        "unlucky_weeks": 1,
+        "lucky_weeks": 1,
+        "best_cross_league_rank": 2,
+        "worst_cross_league_rank": 18
+      },
+      {
+        "league_key": "goats",
+        "roster_id": 1,
+        "manager_name": "timmassie",
+        "games": 13,
+        "actual_win_equivalent": 8.0,
+        "expected_wins": 6.8888888999999995,
+        "luck_wins": 1.1111111,
+        "unlucky_weeks": 2,
+        "lucky_weeks": 2,
+        "best_cross_league_rank": 1,
+        "worst_cross_league_rank": 18
+      },
+      {
         "league_key": "doats",
         "roster_id": 5,
         "manager_name": "NeilCarlson",
-        "games": 12,
+        "games": 13,
         "actual_win_equivalent": 10.0,
-        "expected_wins": 7.7142857399999984,
-        "luck_wins": 2.2857142599999993,
+        "expected_wins": 7.857142879999999,
+        "luck_wins": 2.1428571199999995,
         "unlucky_weeks": 0,
         "lucky_weeks": 3,
         "best_cross_league_rank": 2,
-        "worst_cross_league_rank": 12
+        "worst_cross_league_rank": 16
       }
     ]
   },
