@@ -1,14 +1,14 @@
 # Donut Survival Pool — 2026
 
-Through completed week 13 of 17.
+Through completed week 14 of 17.
 
-18 entrants. 13 on the hook. 5 still unDOUGHfeated.
+18 entrants. 14 on the hook. 4 still unDOUGHfeated.
 
 ## On the Hook
 
-**NeilCarlson** (DOATS) brings donuts in week 14.
+**Nafedog1** (DOATS) brings donuts in week 15.
 
-Week 13 low score: 86.42 points, 17.34 behind the next-lowest eligible team.
+Week 14 low score: 122.28 points, 9.86 behind the next-lowest eligible team.
 
 ## Donut Ledger
 
@@ -27,16 +27,16 @@ Week 13 low score: 86.42 points, 17.34 behind the next-lowest eligible team.
 | 11 | 12 | shawnthegoat33 | GOATS | 117.96 | 0.10 | lowest_score |
 | 12 | 13 | DrewWright17 | GOATS | 77.56 | 20.08 | lowest_score |
 | 13 | 14 | NeilCarlson | DOATS | 86.42 | 17.34 | lowest_score |
+| 14 | 15 | Nafedog1 | DOATS | 122.28 | 9.86 | lowest_score |
 
 ## Still Alive
 
 | Manager | League | Weeks Survived | Closest Call | Week | Season Low |
 | --- | --- | ---: | ---: | ---: | ---: |
-| rachelknowssports | GOATS | 13 | 0.50 | 11 | 97.64 |
-| Bitcoin89 | DOATS | 13 | 1.14 | 11 | 90.30 |
-| Nafedog1 | DOATS | 13 | 4.74 | 4 | 92.82 |
-| tlt292001 | DOATS | 13 | 17.34 | 13 | 103.76 |
-| BF14 | GOATS | 13 | 25.70 | 13 | 104.56 |
+| rachelknowssports | GOATS | 14 | 0.50 | 11 | 97.64 |
+| Bitcoin89 | DOATS | 14 | 1.14 | 11 | 90.30 |
+| tlt292001 | DOATS | 14 | 12.06 | 14 | 103.76 |
+| BF14 | GOATS | 14 | 25.70 | 13 | 104.56 |
 
 Closest call is the smallest number of points a manager finished above that week's donut-winning score.
 
@@ -57,6 +57,7 @@ Closest call is the smallest number of points a manager finished above that week
 | 11 | Assigned | 117.96 | 8 | 7 |
 | 12 | Assigned | 77.56 | 7 | 6 |
 | 13 | Assigned | 86.42 | 6 | 5 |
+| 14 | Assigned | 122.28 | 5 | 4 |
 
 ## Warnings
 
