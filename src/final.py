@@ -427,16 +427,13 @@ def build_final_snapshot_data(
             )
         )
 
-        if opponent_roster_id is None:
+        if opponent_roster_id is None and matchup_record.get("matchup_id") is not None:
             raise FinalBuildError(
-                f"No opponent found for "
-                f"roster {roster_id}"
+                f"No opponent found for roster {roster_id}"
             )
-
-        if matchup_id is None:
+        if matchup_id is None and matchup_record.get("matchup_id") is not None:
             raise FinalBuildError(
-                f"No matchup ID found for "
-                f"roster {roster_id}"
+                f"No matchup ID found for roster {roster_id}"
             )
 
         raw_starters = (
@@ -558,6 +555,15 @@ def build_final_snapshot_data(
         team_warnings: list[
             str
         ] = []
+
+        if matchup_id is None:
+            warning = (
+                f"Roster {roster_id} has no assigned head-to-head "
+                "matchup (Sleeper matchup_id=null; possible playoff "
+                "bye or unpaired roster)."
+            )
+            team_warnings.append(warning)
+            league_warnings.append(warning)
 
         for slot, raw_player_id in (
             enumerate(

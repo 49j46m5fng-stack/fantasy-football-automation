@@ -246,3 +246,36 @@ def test_final_capture_survives_derived_analytics_failure(
     assert agent_context_calls == [
         ("2026", 3, "final"),
     ]
+
+
+def test_strict_automation_reports_late_thursday_job(monkeypatch) -> None:
+    from datetime import datetime as RealDatetime
+    from src.orchestration import OrchestrationError, run_auto
+    from src.schedule import load_weekly_schedule
+
+    schedule = load_weekly_schedule()
+
+    class LateClock:
+        @staticmethod
+        def now(tz):
+            return RealDatetime(2026, 12, 17, 14, 30, tzinfo=tz)
+
+    monkeypatch.setattr("src.orchestration.datetime", LateClock)
+    with pytest.raises(OrchestrationError, match="MISSED baseline Week 15"):
+        run_auto(schedule, minimum_week=2, strict_schedule=True)
+
+
+def test_normal_automation_can_safely_skip_outside_window(monkeypatch) -> None:
+    from datetime import datetime as RealDatetime
+    from src.orchestration import run_auto
+    from src.schedule import load_weekly_schedule
+
+    schedule = load_weekly_schedule()
+
+    class LateClock:
+        @staticmethod
+        def now(tz):
+            return RealDatetime(2026, 12, 17, 14, 30, tzinfo=tz)
+
+    monkeypatch.setattr("src.orchestration.datetime", LateClock)
+    assert run_auto(schedule, minimum_week=2, strict_schedule=False) == 0

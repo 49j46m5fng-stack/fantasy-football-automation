@@ -158,3 +158,33 @@ def test_empty_starting_slots_are_not_player_ids() -> None:
 
 def test_missing_starters_becomes_empty_list() -> None:
     assert get_starting_player_ids({}) == []
+
+def test_playoff_bye_is_not_fabricated_into_a_matchup() -> None:
+    records = [
+        {"roster_id": 1, "matchup_id": 42},
+        {"roster_id": 2, "matchup_id": 42},
+        {"roster_id": 3, "matchup_id": None},
+        {"roster_id": 4, "matchup_id": None},
+    ]
+    matchups = pair_matchups(LEAGUE_KEY, LEAGUE_ID, 15, records)
+    assert len(matchups) == 1
+    assert (matchups[0].roster_a_id, matchups[0].roster_b_id) == (1, 2)
+
+
+def test_missing_matchup_id_is_still_rejected() -> None:
+    with pytest.raises(NormalizationError, match="valid integer matchup_id"):
+        pair_matchups(
+            LEAGUE_KEY, LEAGUE_ID, 15,
+            [{"roster_id": 3}],
+        )
+
+
+def test_playoff_bye_does_not_hide_orphaned_matchups() -> None:
+    with pytest.raises(NormalizationError, match="exactly 2 rosters"):
+        pair_matchups(
+            LEAGUE_KEY, LEAGUE_ID, 15,
+            [
+                {"roster_id": 1, "matchup_id": 9},
+                {"roster_id": 2, "matchup_id": None},
+            ],
+        )

@@ -398,22 +398,15 @@ def build_sunday_snapshot_data(
             )
         )
 
-        if opponent_roster_id is None:
-            raise SundayBuildError(
-                f"No opponent found for "
-                f"roster {roster_id}"
-            )
+        matchup_id = matchup_id_lookup.get(roster_id)
 
-        matchup_id = (
-            matchup_id_lookup.get(
-                roster_id
-            )
-        )
-
-        if matchup_id is None:
+        if opponent_roster_id is None and matchup_record.get("matchup_id") is not None:
             raise SundayBuildError(
-                f"No matchup ID found for "
-                f"roster {roster_id}"
+                f"No opponent found for roster {roster_id}"
+            )
+        if matchup_id is None and matchup_record.get("matchup_id") is not None:
+            raise SundayBuildError(
+                f"No matchup ID found for roster {roster_id}"
             )
 
         raw_starters = (
@@ -616,6 +609,12 @@ def build_sunday_snapshot_data(
         team_warnings = list(
             team_projection.warnings
         )
+        if matchup_id is None:
+            team_warnings.append(
+                f"Roster {roster_id} has no assigned head-to-head "
+                "matchup (Sleeper matchup_id=null; possible playoff "
+                "bye or unpaired roster)."
+            )
 
         league_warnings.extend(
             team_warnings

@@ -244,3 +244,20 @@ def test_missing_matchup_record_is_rejected() -> None:
             overrides={},
             capture_context={},
         )
+
+def test_baseline_preserves_unpaired_playoff_teams_and_projections() -> None:
+    league, users, rosters, matchups, players, projections = sample_inputs()
+    for record in matchups:
+        record["matchup_id"] = None
+    snapshot = build_baseline_snapshot_data(
+        league_key="goats", league_id=LEAGUE_ID, week=15,
+        league=league, users=users, rosters=rosters,
+        matchup_records=matchups, players=players,
+        projection_lookup=projections, overrides={}, capture_context={},
+    )
+    assert snapshot["matchups"] == []
+    assert len(snapshot["teams"]) == 2
+    assert snapshot["teams"][0]["baseline_projection"] == 10.0
+    assert all(t["matchup_id"] is None for t in snapshot["teams"])
+    assert all(t["opponent_roster_id"] is None for t in snapshot["teams"])
+    assert len([w for w in snapshot["warnings"] if "unpaired roster" in w]) == 2

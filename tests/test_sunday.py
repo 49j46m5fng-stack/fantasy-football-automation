@@ -482,3 +482,19 @@ def test_roster_set_must_match_baseline() -> None:
             overrides={},
             capture_context={},
         )
+
+def test_sunday_preserves_unpaired_playoff_teams_with_scores() -> None:
+    baseline, league, users, rosters, matchups, players, projections = sample_inputs()
+    for record in matchups:
+        record["matchup_id"] = None
+    result = build_sunday_snapshot_data(
+        season=SEASON, league_key="goats", league_id=LEAGUE_ID, week=1,
+        baseline_snapshot=baseline, league=league, users=users,
+        rosters=rosters, matchup_records=matchups, players=players,
+        projection_lookup=projections, overrides={}, capture_context={},
+    )
+    assert result["matchups"] == []
+    assert len(result["teams"]) == 2
+    assert all(t["matchup_id"] is None for t in result["teams"])
+    assert all(t["opponent_roster_id"] is None for t in result["teams"])
+    assert len([w for w in result["warnings"] if "unpaired roster" in w]) == 2

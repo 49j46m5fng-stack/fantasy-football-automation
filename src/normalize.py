@@ -83,7 +83,7 @@ def pair_matchups(
     week: int,
     matchup_records: list[dict[str, Any]],
 ) -> list[FantasyMatchup]:
-    """Group weekly Sleeper records into two-roster matchups."""
+    """Pair scheduled opponents; leave explicit null IDs unpaired."""
 
     groups: dict[int, list[int]] = defaultdict(list)
 
@@ -91,14 +91,21 @@ def pair_matchups(
         matchup_id = record.get("matchup_id")
         roster_id = record.get("roster_id")
 
-        if not isinstance(matchup_id, int):
-            raise NormalizationError(
-                "Matchup record is missing a valid integer matchup_id"
-            )
-
-        if not isinstance(roster_id, int):
+        if not isinstance(roster_id, int) or isinstance(roster_id, bool):
             raise NormalizationError(
                 "Matchup record is missing a valid integer roster_id"
+            )
+
+        # Sleeper uses an explicit null matchup_id for teams without a
+        # head-to-head pairing (including playoff byes / eliminated teams).
+        # Their roster, scores, and starters must still be captured, but
+        # they must NOT be placed into a fabricated matchup.
+        if matchup_id is None and "matchup_id" in record:
+            continue
+
+        if not isinstance(matchup_id, int) or isinstance(matchup_id, bool):
+            raise NormalizationError(
+                "Matchup record is missing a valid integer matchup_id"
             )
 
         groups[matchup_id].append(roster_id)

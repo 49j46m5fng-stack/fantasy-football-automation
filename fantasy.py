@@ -256,6 +256,12 @@ def build_parser() -> argparse.ArgumentParser:
     )
 
     auto_parser.add_argument(
+        "--strict-schedule",
+        action="store_true",
+        help="Fail a scheduled job that started after its capture window.",
+    )
+
+    auto_parser.add_argument(
         "--min-week",
         type=int,
         default=None,
@@ -290,6 +296,7 @@ def main() -> int:
                 minimum_week=(
                     args.min_week
                 ),
+                strict_schedule=args.strict_schedule,
             )
 
         if args.command == "analytics":

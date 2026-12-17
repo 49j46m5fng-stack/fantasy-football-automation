@@ -627,3 +627,20 @@ def test_report_renders_without_optional_analytics() -> None:
         in markdown
     )
     assert "100.0%" in markdown
+
+
+def test_sleeper_playoff_start_caps_regular_season_analytics(tmp_path) -> None:
+    from src.season_orchestration import regular_season_analytics_limit
+
+    for league_key, first_playoff_week in (("goats", 15), ("doats", 16)):
+        write_snapshot(
+            data_root=tmp_path, season="2026", week=14,
+            league_key=league_key, league_id="test-league", stage="final",
+            data={
+                "league": {"settings": {"playoff_week_start": first_playoff_week}},
+                "teams": [], "matchups": [],
+            },
+        )
+    assert regular_season_analytics_limit(
+        tmp_path, "2026", ("goats", "doats"), 14
+    ) == 14

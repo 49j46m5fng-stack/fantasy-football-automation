@@ -1966,6 +1966,7 @@ def run_auto(
     schedule: WeeklySchedule,
     check_only: bool = False,
     minimum_week: int | None = None,
+    strict_schedule: bool = False,
 ) -> int:
     """Run whichever generic weekly stage is due now."""
 
@@ -1989,6 +1990,24 @@ def run_auto(
     )
 
     if due is None:
+        # Automated pulls must not silently report success when GitHub
+        # starts a scheduled job after its configured capture window.
+        # Outside the configured season there is no expected pull.
+        if strict_schedule:
+            first_week = max(1, minimum_week or schedule.minimum_generic_week)
+            for stage in ("baseline", "sunday", "final"):
+                for week in range(first_week, schedule.regular_season_weeks + 1):
+                    window = stage_window(schedule, stage, week)
+                    if window.opens_at.date() == now.date() and now >= window.closes_at:
+                        raise OrchestrationError(
+                            f"MISSED {stage} Week {week} capture window. "
+                            f"Job started {now.isoformat()}, after "
+                            f"{window.closes_at.isoformat()}. "
+                            "Check GitHub Actions schedule delays and "
+                            "use an explicitly labeled manual recovery "
+                            "if historical capture is no longer possible."
+                        )
+
         print()
         print(
             "No fantasy automation stage "

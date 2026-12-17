@@ -76,10 +76,12 @@ def test_baseline_window_runs_around_noon() -> None:
         == 30
     )
 
+    # Backup triggers can finish later than the first Thursday pull.
     assert (
         window.closes_at.hour
-        == 13
+        == 14
     )
+    assert window.closes_at.minute == 15
 
 
 def test_due_baseline_resolves_week2() -> None:

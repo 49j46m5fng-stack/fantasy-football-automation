@@ -185,20 +185,18 @@ def build_baseline_snapshot_data(
             roster_id
         )
 
-        if opponent_roster_id is None:
+        matchup_id = matchup_id_lookup.get(roster_id)
+
+        # Unpaired playoff rosters still need their player projections.
+        # A real matchup with only one roster is invalid and is already
+        # rejected by pair_matchups; never manufacture an opponent.
+        if opponent_roster_id is None and matchup_record.get("matchup_id") is not None:
             raise BaselineBuildError(
-                f"No opponent found for "
-                f"roster {roster_id}"
+                f"No opponent found for roster {roster_id}"
             )
-
-        matchup_id = matchup_id_lookup.get(
-            roster_id
-        )
-
-        if matchup_id is None:
+        if matchup_id is None and matchup_record.get("matchup_id") is not None:
             raise BaselineBuildError(
-                f"No matchup ID found for "
-                f"roster {roster_id}"
+                f"No matchup ID found for roster {roster_id}"
             )
 
         raw_starters = (
@@ -313,6 +311,12 @@ def build_baseline_snapshot_data(
         team_warnings = list(
             team_projection.warnings
         )
+        if matchup_id is None:
+            team_warnings.append(
+                f"Roster {roster_id} has no assigned head-to-head "
+                "matchup (Sleeper matchup_id=null; possible playoff "
+                "bye or unpaired roster)."
+            )
 
         league_warnings.extend(
             team_warnings

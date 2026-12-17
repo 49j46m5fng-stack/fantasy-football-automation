@@ -50,6 +50,7 @@ from src.season_report import (
 from src.simulation import (
     RemainingGame,
 )
+from src.storage import build_snapshot_path, read_snapshot
 from src.sleeper import (
     SleeperAPIError,
     SleeperClient,
@@ -372,6 +373,47 @@ def build_remaining_schedule(
     )
 
 
+def regular_season_analytics_limit(
+    data_root: Path,
+    season: str,
+    league_keys: tuple[str, ...],
+    latest_completed_week: int,
+) -> int | None:
+    """Return the last regular-season week from archived Sleeper settings.
+
+    Sleeper may leave playoff byes and eliminated rosters with null
+    matchup_ids. Regular-season standings/luck require a weekly opponent
+    for every roster; never invent matchups to compute those stats.
+    """
+    end_weeks: list[int] = []
+
+    for league_key in league_keys:
+        path = build_snapshot_path(
+            data_root=data_root,
+            season=season,
+            league_key=league_key,
+            week=latest_completed_week,
+            stage="final",
+        )
+        snapshot = read_snapshot(path)
+        data = snapshot.get("data", {})
+        league = data.get("league", {}) if isinstance(data, dict) else {}
+        settings = league.get("settings", {}) if isinstance(league, dict) else {}
+        playoff_start = (
+            settings.get("playoff_week_start")
+            if isinstance(settings, dict)
+            else None
+        )
+        if (
+            isinstance(playoff_start, int)
+            and not isinstance(playoff_start, bool)
+            and playoff_start > 1
+        ):
+            end_weeks.append(playoff_start - 1)
+
+    return min(end_weeks) if end_weeks else None
+
+
 def run_analytics(
     through_week: int | None = None,
     config_path: Path = Path("config.json"),
@@ -419,6 +461,27 @@ def run_analytics(
         )
 
     completed_through = weeks[-1]
+
+    regular_season_end = regular_season_analytics_limit(
+        data_root=data_root,
+        season=season,
+        league_keys=league_keys,
+        latest_completed_week=completed_through,
+    )
+    if regular_season_end is not None and max_week > regular_season_end:
+        print(
+            f"INFO: Sleeper playoffs start after Week {regular_season_end}. "
+            "Regular-season standings/luck are capped at that week; "
+            "playoff team scores remain in immutable final snapshots "
+            "and the donut pool."
+        )
+        max_week = regular_season_end
+        weeks = [week for week in weeks if week <= max_week]
+        if not weeks:
+            raise OrchestrationError(
+                "No regular-season final snapshots are available for analytics"
+            )
+        completed_through = weeks[-1]
 
     warnings: list[str] = []
 

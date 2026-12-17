@@ -35,34 +35,42 @@ on:
         type: boolean
 
   schedule:
-    # Monday — Sunday recap / MNF checkpoint.
-    - cron: "5 7 * * 1"
+    # Backup slots mitigate delayed/dropped GitHub schedules. Each stage
+    # remains idempotent: existing immutable snapshots are not overwritten.
+    # Monday morning, Sunday recap / pre-MNF (Central time).
+    - cron: "9 7 * * 1"
+      timezone: "America/Chicago"
+    - cron: "34 7 * * 1"
+      timezone: "America/Chicago"
+    - cron: "9 8 * * 1"
+      timezone: "America/Chicago"
+    - cron: "39 9 * * 1"
+      timezone: "America/Chicago"
+    - cron: "9 11 * * 1"
       timezone: "America/Chicago"
 
-    - cron: "15 7 * * 1"
+    # Tuesday morning, final results after Monday Night Football.
+    - cron: "11 7 * * 2"
+      timezone: "America/Chicago"
+    - cron: "41 7 * * 2"
+      timezone: "America/Chicago"
+    - cron: "11 8 * * 2"
+      timezone: "America/Chicago"
+    - cron: "41 9 * * 2"
+      timezone: "America/Chicago"
+    - cron: "11 11 * * 2"
       timezone: "America/Chicago"
 
-    - cron: "25 7 * * 1"
+    # Thursday before kickoff, baseline + late fallback opportunities.
+    - cron: "37 11 * * 4"
       timezone: "America/Chicago"
-
-    # Tuesday — post-MNF final checkpoint.
-    - cron: "00 7 * * 2"
+    - cron: "7 12 * * 4"
       timezone: "America/Chicago"
-
-    - cron: "20 7 * * 2"
+    - cron: "37 12 * * 4"
       timezone: "America/Chicago"
-
-    - cron: "30 7 * * 2"
+    - cron: "7 13 * * 4"
       timezone: "America/Chicago"
-
-    # Thursday — normal weekly baseline.
-    - cron: "45 11 * * 4"
-      timezone: "America/Chicago"
-
-    - cron: "55 11 * * 4"
-      timezone: "America/Chicago"
-
-    - cron: "5 12 * * 4"
+    - cron: "37 13 * * 4"
       timezone: "America/Chicago"
 
 permissions:
@@ -122,10 +130,10 @@ jobs:
 
             if [ "$DAY_OF_WEEK" = "2" ]; then
               echo "Tuesday final automation includes Week 1."
-              python fantasy.py auto --min-week 1
+              python fantasy.py auto --min-week 1 --strict-schedule
             else
               echo "Week 1 baseline/Sunday remain on temporary workflows."
-              python fantasy.py auto --min-week 2
+              python fantasy.py auto --min-week 2 --strict-schedule
             fi
 
             exit 0
